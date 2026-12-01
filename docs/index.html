@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>每日推荐系统论文 · 2026-11-28</title>
+<title>每日推荐系统论文 · 2026-12-01</title>
 <style>
 :root {
   --bg: #f5f6f4;
@@ -76,10 +76,74 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 <body>
 <div class="wrap">
 <header>
-  <div class="date">2026-11-28</div>
-  <div class="tally">抓取 300 篇，通过硬过滤 0 篇，达到阈值 0 篇</div>
+  <div class="date">2026-12-01</div>
+  <div class="tally">抓取 300 篇，通过硬过滤 65 篇，达到阈值 4 篇</div>
 </header>
-<p class="empty">今天没有达到阈值的论文。周末和节假日 arXiv 不发布新论文，工作日出现这种情况可以考虑调低阈值。</p>
+<h2>今天读这些</h2><article class="paper">
+  <div class="mark">
+    <span class="num">1</span>
+    <span class="sub">11 分</span>
+  </div>
+  <div class="body">
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.40710">CC-RankMixer: View-Centered Training of Per-Token FFNs for Industrial Ranking</a></h3>
+    <p class="who">Chao Ma、Shun Jia、Chuan Qin、Qiangsheng Bai 等 10 人</p>
+    
+    <details>
+      <summary>英文摘要</summary>
+      <p class="abs">Industrial ranking models need expressive feature interactions without increasing serving cost. RankMixer uses parameter-free token mixing and independent per-token feed-forward networks (P-FFNs). We propose CC-RankMixer, a view-centered training parameterization that couples P-FFNs through a shared weight center while preserving view-specific transformations through multiplicative offsets. The learned effective weights fold exactly into ordinary independent P-FFNs before deployment, preserving the deployed P-FFN graph and its theoretical inference computation. We derive cross-view gradient coupling and effective-weight updates to characterize how shared and specialized learning signals interact. Using the original ranking loss with Adagrad, CC-RankMixer improves both AUC and LogLoss over RankMixer on KuaiRand-27K, MovieLens-1M, and industrial music. On industrial music, AUC increases from 0.7119 to 0.7245 and LogLoss decreases from 0.6190 to 0.6103. A five-day online A/B test observes gains of 3.83% in duration per play and 7.41% in duration per user. Measured view CKA and cross-view gradient-cosine statistics show greater representation similarity and alignment, providing empirical support for coordinated learning across views.</p>
+    </details>
+    <div class="hits"><span>工业信号：a/b test、deployed、online a/b、serving、serving cost</span></div>
+    <p class="links"><a href="https://arxiv.org/abs/2611.40710">arXiv 页面</a><a href="https://arxiv.org/pdf/2611.40710">PDF</a><span class="who">8 pages, 5 figures, 8 tables</span></p>
+  </div>
+</article><h2>可能相关</h2><article class="paper">
+  <div class="mark">
+    <span class="num">2</span>
+    <span class="sub">7 分</span>
+  </div>
+  <div class="body">
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41409">LAMP: Language-Aligned Multi-Intent Parallel Decoding of Semantic IDs for Generative Recommendation</a></h3>
+    <p class="who">Yixuan Xu、Yuheng Chen、Fan Zhang、Hailin Liu 等 9 人</p>
+    
+    <details>
+      <summary>英文摘要</summary>
+      <p class="abs">Generative recommenders retrieve next items by predicting discrete semantic IDs (SIDs), yet existing decoders face an acute tension among index resolution, decoding efficiency, and multi-intent expressiveness. Autoregressive decoders serialize long codes across multiple backbone passes and risk pruning valid targets via beam search. Parallel decoders score flat codes in one pass, but predicting a single set of position-wise marginals breaks intra-item codeword coupling and can tie unsupported &quot;ghost&quot; tuples with plausible purchases. We introduce LAMP (Language-Aligned Multi-Intent Parallel Decoding), a single-pass generative recommender that preserves codeword coupling by scoring each candidate&#x27;s complete ID under multiple learned intent slots before pooling via LogSumExp. During training, a soft winner-take-all mixture loss concentrates gradients on slots that better explain the observed target, while two training-only bidirectional language objectives -- next-title prediction and item-text-to-SID alignment through the shared code head -- anchor slot specialization in discrete code space at zero inference cost. Across three Amazon domains and three seeds, LAMP improves NDCG@10 by 25.0-29.9% over RPG; on the same Qwen3-0.6B backbone, it outperforms MiniOneRec-SFT-AR by 89.2-127.9% while cutting single-request p95 latency by 4.7x-11.9x and raising batched throughput by 13.4x-78.3x. Controlled ablations confirm that bidirectional grounding significantly widens the four-slot advantage over single-readout baselines across all three domains, while item-text alignment yields its largest lifts on low-frequency targets (+37.5-71.8%). LAMP further transfers to training-free SimHash IDs, improves on Toys from 0.6B to 4B parameters, and ranks a resampled one-million-item catalog in 24.0 ms at p95.</p>
+    </details>
+    <div class="hits"><span>工业信号：inference cost、latency、throughput</span><span>公司：amazon</span><span>主题：generative recommendation</span></div>
+    <p class="links"><a href="https://arxiv.org/abs/2611.41409">arXiv 页面</a><a href="https://arxiv.org/pdf/2611.41409">PDF</a><span class="who">11 pages, 4 figures, 3 tables</span></p>
+  </div>
+</article><article class="paper">
+  <div class="mark">
+    <span class="num">3</span>
+    <span class="sub">6 分</span>
+  </div>
+  <div class="body">
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.40864">Codebook-Based Semantic IDs in Generative Recommendation: Enabling Interface, Emerging Bottleneck</a></h3>
+    <p class="who">Danil Gusak、Evgeny Frolov</p>
+    
+    <details>
+      <summary>英文摘要</summary>
+      <p class="abs">Codebook-based semantic IDs (SIDs), short discrete code sequences produced by quantization over item representations, made generative recommendation practical by turning catalog-scale retrieval into low-cardinality generation. Yet the same interface now concentrates the field&#x27;s hardest questions. We revisit the canonical two-stage pipeline for SID-based recommendation - item tokenization using RQ-VAE, K-means variants, or related methods, followed by training a generator to emit the resulting codes - as a past-present-future story. Our thesis is that these identifiers succeeded as an enabling interface, but not yet as a stable theory of item identity for recommendation: a single SID must simultaneously preserve behaviorally useful similarity, protect identity under head-tail skew, survive catalog drift, align with language-model generators, and remain decodable under production constraints. We organize the present literature around five recurring fractures - objective mismatch, identity-versus-sharing tension, static codes in dynamic settings, LLM alignment tax, and serving feedback into identifier design - and argue that SID utility is regime-dependent: model capacity, catalog scale, and interaction density jointly determine whether semantic structure helps or is redundant. We close with a research agenda centered on recommendation-native tokenization, adaptive identity, explicit alignment protocols, and co-design of tokenization with serving.</p>
+    </details>
+    <div class="hits"><span>工业信号：serving</span><span>主题：generative recommendation</span></div>
+    <p class="links"><a href="https://arxiv.org/abs/2611.40864">arXiv 页面</a><a href="https://arxiv.org/pdf/2611.40864">PDF</a></p>
+  </div>
+</article><article class="paper">
+  <div class="mark">
+    <span class="num">4</span>
+    <span class="sub">5 分</span>
+  </div>
+  <div class="body">
+    <h3 class="title"><a href="https://arxiv.org/abs/2611.41084">Jev-GR: Autoregressive Semantic ID Prediction with a Decision LLM for Generative Recommendation</a></h3>
+    <p class="who">Jingyu Li、Chenhao He、Qiuyi Xin、Pengcheng Zhang</p>
+    
+    <details>
+      <summary>英文摘要</summary>
+      <p class="abs">Large language models (LLMs) have spurred interest in generative recommenders that use item descriptions alongside interaction histories to predict what a user will choose next. Generative recommenders retrieve items by predicting semantic identifiers (SIDs) one symbol at a time. Users who reach the same SID prefix face the same catalog-valid continuations, yet their histories can favor different subtrees. An observed item&#x27;s path supplies a ranking signal only at prefixes with competing continuations. We propose Jev-GR, which encodes a user&#x27;s historical SIDs, their corresponding item descriptions, and the current prefix with a Qwen backbone and an OpenJev-initialized adapter. A depth-specific projection scores the valid next symbols from one shared prefix state. Supervised fine-tuning averages each target&#x27;s loss over its branching positions, and beam search ranks unseen items by the cumulative log probabilities of their paths. On the Amazon Industrial and Scientific and Tools and Home Improvement (5-core) datasets, Jev-GR achieves Recall@20 of 0.0893 and 0.0453, respectively, compared with 0.0721 and 0.0349 for the strongest baseline on each dataset. Ablation study shows that Recall and NDCG fall on both datasets when the adapter is frozen or the loss is normalized by the full SID length.</p>
+    </details>
+    <div class="hits"><span>公司：amazon</span><span>主题：generative recommendation、semantic id</span></div>
+    <p class="links"><a href="https://arxiv.org/abs/2611.41084">arXiv 页面</a><a href="https://arxiv.org/pdf/2611.41084">PDF</a><span class="who">Further works to be continued</span></p>
+  </div>
+</article>
 <footer>
   <p><a href="feed.xml">RSS</a> · <a href="archive.html">历史</a></p>
   <p>数据来自 arXiv，按本地规则打分排序。分数只是排序依据，不代表论文质量。</p>
