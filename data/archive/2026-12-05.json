@@ -1,0 +1,1582 @@
+[
+  {
+    "id": "2612.05351",
+    "version": 1,
+    "title": "PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost",
+    "abstract": "Elastic Matryoshka inference allows a single deep neural network to activate subnetworks of different widths in a nested manner to accommodate varying serving budgets. However, constructing such nested networks typically requires costly specialized training. We introduce Post-Training Matryoshka Optimization (PTMO), a framework that reparameterizes pretrained neural networks into Matryoshka-friendly representations without additional training. PTMO comprises three dedicated algorithmic components: (i) identifying and partitioning the network variables into groups that admit function-preserving permutations or orthogonal transformations (MPIGs); (ii) applying composed importance-based transformation to MPIGs; and (iii) allocating heterogeneous widths across MPIGs via budget orchestration to construct nested subnetworks for multiple serving budgets. PTMO supports two complementary use cases. When the resulting subnetworks have meet the desired quality targets, they can be used directly for nested-width inference. When further adaptation is needed, PTMO provides a favorable initialization to accelerate the convergence of Matryoshka-aware training (MAT). Evaluations of convolutional networks, vision-language models, large language models, and diffusion language models across diverse applications, including generative recommendation, image classification, and common-sense reasoning, demonstrate the generality and efficacy of PTMO.",
+    "authors": [
+      "Tianyi Chen",
+      "Christina Huang",
+      "Jiachen Sun",
+      "Anil Ramakrishna",
+      "Daqi Sun",
+      "Kevin Huang",
+      "Zhou Fang",
+      "Baekjin Kim",
+      "Mingfu Liang",
+      "Feng Qi",
+      "Zaiwei Zhang",
+      "Yanhui Guo",
+      "Dian Yu",
+      "Yufei Li",
+      "Yavuz Yetim",
+      "Gaoxiang Liu",
+      "Jean-Pascal Billaud",
+      "Sandeep Pandey",
+      "Frank Shyu",
+      "Xi Liu",
+      "Luke Simon"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T09:40:43Z",
+    "updated": "2026-12-03T09:40:43Z",
+    "abs_url": "https://arxiv.org/abs/2612.05351",
+    "pdf_url": "https://arxiv.org/pdf/2612.05351",
+    "scoring": {
+      "score": 6,
+      "industrial_score": 4,
+      "topic_score": 2,
+      "hits": [
+        {
+          "group": "工业信号",
+          "terms": [
+            "serving"
+          ],
+          "weight": 4
+        },
+        {
+          "group": "主题",
+          "terms": [
+            "generative recommendation"
+          ],
+          "weight": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05789",
+    "version": 1,
+    "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+    "abstract": "Vision-language-action (VLA) policies and streaming egocentric video models must track task progress when recurring visual scenes correspond to different stages of completion. Under this visual-progress aliasing, robotic policies often grasp again after finishing every subgoal (over-acting) or halt one step short (premature stopping), while online video models miss sequential order errors. To address both failure modes, we propose CREST (Completion-Guided Representation and Event Supervision for Training), a unified training framework built on two core designs. First, Completion-Aligned Action Supervision (Action Alignment) turns verified training completions into explicit stopping targets and shorter goal-conditioned prefixes. Second, Event-Progress Memory Supervision (Event Supervision) trains causal memory on cumulative completed event counts via a lightweight training-only Event Probe alongside failed-attempt counterexamples and our Event-Segmented Memory (ESM). Removing the Event Probe after training adds zero inference parameters and zero floating-point operations (FLOPs) to the deployed backbone and task head. Across four robotic memory backbones, three rounds of pretrained VLA adaptation, and two egocentric mistake-detection benchmarks spanning CaptainCook4D and HoloAssist, CREST improves manipulation success, long-horizon video ranking, probability calibration, and non-counting spatial tasks.",
+    "authors": [
+      "Binjie Zhang",
+      "Mike Zheng Shou"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.RO"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T14:23:46Z",
+    "updated": "2026-12-03T14:23:46Z",
+    "abs_url": "https://arxiv.org/abs/2612.05789",
+    "pdf_url": "https://arxiv.org/pdf/2612.05789",
+    "scoring": {
+      "score": 4,
+      "industrial_score": 4,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "工业信号",
+          "terms": [
+            "deployed"
+          ],
+          "weight": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05551",
+    "version": 1,
+    "title": "Bit-Aware Scaling Laws for Memory-Bounded Dense Retrieval",
+    "abstract": "Dense retrieval systems encode files into fixed-dimensional embeddings, making retrieval effective but expensive at web scale. Recent scaling-law work has shown that retrieval quality improves predictably with embedding dimension, yet deployed retrieval systems are constrained not by dimension alone but by the number of bytes used to store and search each vector. This paper develops a bit-aware scaling framework for memory-bounded dense retrieval. We jointly model embedding dimension, quantization precision, model size, corpus size, and index budget, and ask whether a system should spend a fixed memory budget on more dimensions or more precision. Across model families, quantization schemes, and retrieval settings, we find that retrieval loss is best explained by a decomposition into effective representation capacity and an irreducible low-bit distortion floor. This decomposition predicts when high-dimensional low-precision embeddings outperform low-dimensional high-precision embeddings, when aggressive quantization saturates, and how optimal configurations shift under out-of-domain evaluation and larger corpora. Our analysis shows that the native hidden size of an encoder is rarely the memory-optimal representation size and characterizes how memory-optimal choices vary with model size, embedding dimension, precision, corpus scale, and domain shift.",
+    "authors": [
+      "Shu Zhou",
+      "Yufei Song",
+      "Jinman Leng",
+      "Xin Wang",
+      "Tao Fan",
+      "Hao Wang"
+    ],
+    "comments": "AAAI 2027 Received, 9 pages, 5 tables, 5 figures",
+    "journal_ref": "",
+    "categories": [
+      "cs.IR"
+    ],
+    "primary_category": "cs.IR",
+    "published": "2026-12-03T12:04:20Z",
+    "updated": "2026-12-03T12:04:20Z",
+    "abs_url": "https://arxiv.org/abs/2612.05551",
+    "pdf_url": "https://arxiv.org/pdf/2612.05551",
+    "scoring": {
+      "score": 4,
+      "industrial_score": 4,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "工业信号",
+          "terms": [
+            "deployed"
+          ],
+          "weight": 4
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05834",
+    "version": 1,
+    "title": "HAFAR: Hallucination-Aware Filtering and Augmentation Refinement for LLM-Augmented Recommender Systems",
+    "abstract": "Large language models (LLMs) are increasingly used to generate synthetic user profiles that become training edges for recommender systems, yet the preference claims in these profiles are rarely checked against the user's own behaviour. We propose HAFAR (Hallucination-Aware Filtering and Augmentation Refinement), a pre-training filter that audits each LLM-generated claim against the user's own interaction history before any synthetic edge enters the training graph. HAFAR combines a four-category claim taxonomy (Supported, Contradicted, Unverifiable, Label-Unstable) built on an explicit evidence function, a per-user H-score, and a three-gate filter on user reliability, claim support, and cross-seed stability. On MovieLens-1M, naive augmentation raises Average Recommendation Popularity (ARP) by 62.1 units and lowers Long-Tail Coverage (LTC) by 0.025 (p < 0.001 for ARP), while normalised discounted cumulative gain (NDCG@10) rises by 0.009, so an accuracy-only comparison would select the harmful configuration. HAFAR removes 91.3% of the ARP increase, restores LTC to the no-augmentation level, and leaves NDCG@10 not significantly different from it (p = 0.45). On Amazon-Books, naive augmentation raises ARP by 17.7 units and lowers NDCG@10; the filtered condition reduces ARP below the baseline, but it also changes the item-selection rule and the training length, so we do not attribute that gain to filtering alone. In a three-period retraining simulation, the ARP excess of naive augmentation persists in every period on Amazon-Books and is confined to the first period on MovieLens-1M. The filter acts on the training data and needs no change to the recommender, although we evaluate LightGCN only.",
+    "authors": [
+      "Faisal Baber",
+      "Dmitry I. Ignatov",
+      "Majid Sohrabi"
+    ],
+    "comments": "40 pages, 7 figures. Code: https://github.com/BaberFaisal/Hallucination-Aware-Filtering-for-LLM-Augmented-Recommender-Systems",
+    "journal_ref": "",
+    "categories": [
+      "cs.IR",
+      "cs.LG"
+    ],
+    "primary_category": "cs.IR",
+    "published": "2026-12-03T14:45:56Z",
+    "updated": "2026-12-03T14:45:56Z",
+    "abs_url": "https://arxiv.org/abs/2612.05834",
+    "pdf_url": "https://arxiv.org/pdf/2612.05834",
+    "scoring": {
+      "score": 3,
+      "industrial_score": 3,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "公司",
+          "terms": [
+            "amazon"
+          ],
+          "weight": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05157",
+    "version": 1,
+    "title": "How soon AI crawlers fetch new pages: a paired comparison with Googlebot",
+    "abstract": "A new page on a website, such as a product or an article, can enter an AI system's own index or training corpus only after the system's crawler has fetched it. How AI crawlers find and choose pages is undocumented, and the only published measurement of how soon they fetch new pages covers a single website. In this work, we measure whether and when eight AI crawlers and two search crawlers fetch a site's new pages, using a Kaplan-Meier analysis of the time to first fetch, paired with smartphone Googlebot on the same pages, on 2,677 Prerender customer accounts from February 2025 to September 2026. Within 30 days, the AI search crawlers reach 28 to 47% of the new pages on the median site and the training crawlers 31 to 65%, against 80 to 97% for Googlebot on the same pages, and the user-triggered fetcher ChatGPT-User reaches 22%. Most of what a crawler reaches, it reaches on the first day; by day 180 it adds 12 to 17 points, but the gap to Googlebot remains. The gap is not specific to new pages: each crawler reaches a site's established pages about as often as its new ones, it favors the pages Googlebot fetches most, and its reach does not grow on the same sites over 20 months. A bootstrap and a sign test over accounts find every gap significant. We conclude that AI crawlers fetch a smaller share of each site, chosen by importance, rather than reaching new pages late. Therefore, a page that is not among a site's most-fetched pages may stay out of an AI system's own index for months, while Google has it within days.",
+    "authors": [
+      "Jens E. d'Hondt",
+      "Joe Walsh"
+    ],
+    "comments": "12 pages, 2-column",
+    "journal_ref": "",
+    "categories": [
+      "cs.DB",
+      "cs.IR",
+      "cs.NI"
+    ],
+    "primary_category": "cs.DB",
+    "published": "2026-12-03T07:33:55Z",
+    "updated": "2026-12-03T07:33:55Z",
+    "abs_url": "https://arxiv.org/abs/2612.05157",
+    "pdf_url": "https://arxiv.org/pdf/2612.05157",
+    "scoring": {
+      "score": 3,
+      "industrial_score": 3,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "公司",
+          "terms": [
+            "google"
+          ],
+          "weight": 3
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.06141",
+    "version": 1,
+    "title": "USC AIHub: Design and Empirical Characterization of Shared Generative AI Infrastructure for Higher Education",
+    "abstract": "Universities face growing demand for generative AI while managing constraints in GPU capacity, service governance, and model integration. We present USC AIHub, a university-hosted generative AI service integrating Open WebUI, LiteLLM, Ollama, and vLLM on a server equipped with four NVIDIA H100 GPUs. We characterize the platform through four representative workload families: academic question answering, agentic programming, retrieval-augmented generation (RAG), and multimodal image understanding, complemented by a concurrent inference benchmark. On 1,500 MMLU requests across five models, Nemotron achieves 92.7\\% end-to-end task success, while GPT-OSS-20B achieves 91.3% with a median latency of 0.62 seconds. Direct GPT-OSS-20B generation passes 92.1% of HumanEval tasks, outperforming the evaluated Codex configurations while requiring substantially less runtime and fewer reported tokens in the first Codex run. RAG improves task success from 93.9% to 99.0% on knowledge-covered SciQ questions and from 14.6% to 53.1% on recent institutional-document questions under provisional AI-assisted grading. Both evaluated multimodal models correctly answer all 360 controlled synthetic visual questions and appropriately abstain when visual evidence is unavailable and abstention is permitted. A local vLLM benchmark demonstrates a 16.8-fold increase in output-token throughput across concurrency limits of 1--64, accompanied by increased first-token latency. This backend-only test excludes gateway overhead. These results characterize the capabilities and limitations of shared university AI infrastructure and highlight workload-dependent trade-offs among correctness, response coverage, retrieval effectiveness, and inference efficiency. The study provides an empirical foundation for institutional AI service deployment and future capacity planning.",
+    "authors": [
+      "Nathan Elger",
+      "Jun Zhou",
+      "Ben Torkian",
+      "Adam Frederiksen",
+      "Myk Milligan",
+      "Bob Doran",
+      "David Reddy",
+      "Beth Woods",
+      "Harry Jenkins",
+      "Chris Drake",
+      "Austin Blackwell",
+      "Paul Sagona"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T17:39:34Z",
+    "updated": "2026-12-03T17:39:34Z",
+    "abs_url": "https://arxiv.org/abs/2612.06141",
+    "pdf_url": "https://arxiv.org/pdf/2612.06141",
+    "scoring": {
+      "score": 2,
+      "industrial_score": 2,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "工业信号",
+          "terms": [
+            "latency",
+            "throughput"
+          ],
+          "weight": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05915",
+    "version": 1,
+    "title": "MESH: Towards Efficient and Accurate Multi-Hop Retrieval of Enterprise Information for Confidential AI Systems",
+    "abstract": "Enterprise AI applications often require connecting information that is distributed across multiple confidential documents to third-party AI systems. To mitigate privacy and security risks, we advocate trusted execution environments (TEEs) for protecting this knowledge during Agentic AI processing, but TEEs come with memory constraints and higher latency for retrieval and inference. To this end, we present MESH (Multi-hop Evidence Search over Hierarchies), a semantic retrieval framework for accurate and efficient confidential multi-hop question answering. MESH compiles source documents into linked knowledge pages that retain source references and record how new facts relate to earlier ones. It then summarizes overlapping groups of directly linked pages into navigation summaries, which are indexed with hybrid lexical methods. During inference, the retrieval agent tracks unresolved evidence requirements and uses them to steer bounded iterative search. Each answer claim must resolve to text the agent actually read, and summaries are used only for navigation. We also propose a deployment design in which retrieval runs inside an Intel TDX confidential virtual machine and inference runs on an NVIDIA H100 in confidential-computing mode, with storage keys released only after attestation. On standard benchmarks, such as HotpotQA and 2WikiMultiHopQA, MESH achieves the highest F1 on HotpotQA (0.798) and the highest supporting-page recall on 2WikiMultiHopQA (0.950). It remains competitive with state-of-the-art methods for answer accuracy while reducing average answering time by 31--35\\% and retrieval steps by 14--30\\%, an important component of resource-constrained TEE-based AI systems.",
+    "authors": [
+      "Yusen Fan",
+      "Bharadwaj Veeravalli",
+      "Bharath Ramesh"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.IR",
+      "cs.CR",
+      "cs.PF"
+    ],
+    "primary_category": "cs.IR",
+    "published": "2026-12-03T15:30:01Z",
+    "updated": "2026-12-03T15:30:01Z",
+    "abs_url": "https://arxiv.org/abs/2612.05915",
+    "pdf_url": "https://arxiv.org/pdf/2612.05915",
+    "scoring": {
+      "score": 2,
+      "industrial_score": 2,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "工业信号",
+          "terms": [
+            "latency"
+          ],
+          "weight": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05562",
+    "version": 1,
+    "title": "REMAIN: Remembering Past the Context in Streaming Egocentric Video",
+    "abstract": "Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By bypassing dense captioning during ingestion, REMAIN writes memory continuously at low cost while remaining ready to answer a query at any moment. On TeleEgo's multi-hour egocentric streams, REMAIN preserves accuracy on queries whose evidence lies within the window, and improves accuracy by 9.1 points once the evidence falls outside it. On EgoLifeQA's week-long stream, with every setting carried over from TeleEgo, it improves accuracy over the window alone by 7.2 points. With speech recognition as a front end shared by every method, writing the memory takes 84 to 94% less GPU time than captioning every clip. These findings demonstrate that, given transcribed speech, multi-hour egocentric streams can be indexed cheaply and interpreted strictly on demand. Code and the evaluation protocol will be released.",
+    "authors": [
+      "An-Kai Chen",
+      "Yi-Chun Chang",
+      "Cheng-Han Chiang",
+      "Chi-Wei Lee",
+      "Wingwa Fu",
+      "Po-Chih Kuo",
+      "Shang-Hong Lai"
+    ],
+    "comments": "11 pages, 6 figures",
+    "journal_ref": "",
+    "categories": [
+      "eess.IV",
+      "cs.CV",
+      "cs.IR",
+      "cs.MM"
+    ],
+    "primary_category": "eess.IV",
+    "published": "2026-12-03T12:14:44Z",
+    "updated": "2026-12-03T12:14:44Z",
+    "abs_url": "https://arxiv.org/abs/2612.05562",
+    "pdf_url": "https://arxiv.org/pdf/2612.05562",
+    "scoring": {
+      "score": 2,
+      "industrial_score": 0,
+      "topic_score": 2,
+      "hits": [
+        {
+          "group": "主题",
+          "terms": [
+            "one model"
+          ],
+          "weight": 2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.06233",
+    "version": 1,
+    "title": "CADRoom3D: One Image, Shared Geometry, Structured Rooms",
+    "abstract": "CADRoom3D recovers CAD objects and room structure from a single image in a feed-forward manner. The result is a compact 3D representation of the scene in the image. Using shared scene-wide geometric features, CADRoom3D performs object-normalized pose regression and produces CAD retrieval embeddings and plane sets. Lightweight heads sit on top of a feed-forward geometry transformer that serves as the image-level backbone. To exploit retrieved shape information while accommodating imperfect matches, we combine CAD-free and CAD-conditioned pose hypotheses at little additional cost. On ScanNet, CADRoom3D improves the state of the art from 21.0% to 35.4% in retrieval-aware alignment accuracy and from 50.5% to 69.6% in camera-frustum plane AP. Our CAD alignment generalizes zero-shot, and our pose regression heads outperform state-of-the-art CAD-free and CAD-conditioned pose estimators. CADRoom3D is fast, running in 63 ms (excluding segmentation) for an image containing 8 objects.",
+    "authors": [
+      "Can Gümeli",
+      "Weihang Li",
+      "Luca Collorone",
+      "Benjamin Busam"
+    ],
+    "comments": "15 pages, 11 figures, 7 tables. Project page: https://www.cangumeli.com/CADRoom3D/",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.GR",
+      "cs.LG"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T18:34:32Z",
+    "updated": "2026-12-03T18:34:32Z",
+    "abs_url": "https://arxiv.org/abs/2612.06233",
+    "pdf_url": "https://arxiv.org/pdf/2612.06233",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06225",
+    "version": 1,
+    "title": "GLANCE: Global-Local Alignment of Neural and Contextual Embeddings for Brain-Language Sentence Retrieval",
+    "abstract": "Identifying heard language from neural activity requires models that align distributed, time-varying brain signals with linguistic representations. We introduce GLANCE (Global-Local Alignment of Neural and Contextual Embeddings), a framework for sentence retrieval from stereo-electroencephalography (sEEG) recorded during naturalistic movie viewing. GLANCE combines recurrent temporal encoding and spatial attention with complementary global and local matching pathways. The global pathway aligns a neural sentence representation with candidate sentence embeddings, while the local pathway compares time-resolved neural features with contextual candidate-word embeddings, without requiring word-onset supervision or a fixed word-to-time alignment. Training combines a multi-positive contrastive objective that accounts for repeated transcripts, lightweight adaptation of frozen text features, and paired full and partially masked neural views. We evaluate GLANCE on 13 recordings from four Brain Treebank participants using temporally blocked splits. Under 100-way within-movie retrieval, GLANCE achieves subject-averaged Recall@10 of 15.13% with standard candidates and 14.20% with duration-matched candidates. Mean Recall@10 exceeds the 10% random-ranking reference in all 13 recordings under both protocols. These findings support global-local embedding alignment for retrieving heard sentences from intracranial activity during naturalistic movie viewing.",
+    "authors": [
+      "Mehrnaz Asadi",
+      "Parsa Razmara",
+      "Saba A. Farahani",
+      "S. Alireza Seyyed Mousavi",
+      "Hung Cao",
+      "Amir M. Rahmani",
+      "Terence D. Sanger"
+    ],
+    "comments": "21 pages, 3 figures, 11 tables",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T18:30:10Z",
+    "updated": "2026-12-03T18:30:10Z",
+    "abs_url": "https://arxiv.org/abs/2612.06225",
+    "pdf_url": "https://arxiv.org/pdf/2612.06225",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06186",
+    "version": 1,
+    "title": "Differentiable 3D Quantum Transport Beyond Potentials",
+    "abstract": "The design variables of a nanoscale electron device are mostly material and geometric: layer thicknesses, alloy compositions and cross-sections. Gradient-based design therefore needs derivatives of the transmission with respect to these quantities, whereas existing differentiable transport solvers act on potentials or tight-binding matrix elements in one, two or atomistic dimensions. We develop a three-dimensional finite-volume NEGF solver whose transmission is differentiated exactly, as a discrete model, with respect to the effective-mass field, the cell widths and interface positions, the lead parameters and the device-lead coupling. Leads whose mass varies across the cross-section are solved exactly and differentiated through Stein equations that diagonalise in a transverse basis. The recursive adjoints need 16 times less memory than automatic differentiation, and all derivatives agree with finite differences. In a resonant-tunnelling nanowire, optimising interface positions outperformed composition-only optimisation in all 20 paired runs. Code and data are available at https://github.com/eshwarRA/diff-negf-3d",
+    "authors": [
+      "Eshwar R A",
+      "Shreyus Goutham Kumar"
+    ],
+    "comments": "32 pages, 8 figures, 12 tables, 3 algorithms. Research conducted at the Quantum and Nano Devices Laboratory (QuaNaD), PES University. Code and data: https://github.com/eshwarRA/diff-negf-3d",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "cond-mat.mtrl-sci",
+      "math.NA"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T18:10:30Z",
+    "updated": "2026-12-03T18:10:30Z",
+    "abs_url": "https://arxiv.org/abs/2612.06186",
+    "pdf_url": "https://arxiv.org/pdf/2612.06186",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06184",
+    "version": 1,
+    "title": "DarijaEEG: An EEG Corpus of Imagined and Articulated Speech in Moroccan Darija, with a Reproducible Decoding Benchmark",
+    "abstract": "Objective. Imagined-speech brain-computer interfaces are evaluated almost entirely on Indo-European languages and on corpora recorded in a single session. We release DarijaEEG, to our knowledge the first EEG corpus of imagined and articulated speech in Moroccan Darija, together with a reproducible decoding benchmark. Approach. One native speaker produced fifteen care-giving words, imagined and articulated, fifteen times each per condition in each of eight sessions on separate days: 1797 imagined and 1796 articulated trials of 64-channel EEG with synchronised audio, released in XDF and BIDS. The benchmark predefines leave-one-session-out and sub-block partitions, balanced accuracy reported with the detectability bound implied by sample size, and reference results for ten representations and two convolutional networks, with nested pipeline selection and temporal, spectral and electrode controls. Main results. Event timing was stable to 1.1 ms, and the visual evoked response to the written cue was consistent across the eight days. Articulated speech decoding reached 30.5% balanced accuracy across sessions (chance 6.7%). Imagined speech decoding reached 7.6% under nested selection (p = 0.056), at the resolution limit of the corpus, and no representation or network performed above chance after correction for the configurations searched. Imagery nonetheless produced a theta-to-beta desynchronisation, strongest in mu over left central electrodes and without the low-gamma increase of articulation. Three apparently positive imagined-speech results did not survive the controls of the benchmark. Significance. DarijaEEG gives Darija imagined-speech research a common starting point: a multi-session corpus, predefined partitions, reference results, code that recomputes every number, and an evaluation protocol that separates real decoding gains from pipeline selection and artifact.",
+    "authors": [
+      "Sanae Belfrouh",
+      "Fatima Zahra Salmam",
+      "Rahhal Errattahi",
+      "Owais Mujtaba Khanday",
+      "Mohamed Baha Ben Ticha",
+      "Marc Ouellet",
+      "Jose A. Gonzalez-Lopez"
+    ],
+    "comments": "25 pages, 8 figures, 5 tables. Submitted to the Journal of Neural Engineering",
+    "journal_ref": "",
+    "categories": [
+      "cs.HC",
+      "cs.CL",
+      "cs.LG"
+    ],
+    "primary_category": "cs.HC",
+    "published": "2026-12-03T18:10:17Z",
+    "updated": "2026-12-03T18:10:17Z",
+    "abs_url": "https://arxiv.org/abs/2612.06184",
+    "pdf_url": "https://arxiv.org/pdf/2612.06184",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06178",
+    "version": 1,
+    "title": "Wind2Damage: Physics-Informed Dual-Task Learning for Pre-Landfall Prediction of Hurricane Wind-Induced Building Damage",
+    "abstract": "Hurricane wind damage can affect large areas rapidly, requiring pre-landfall estimates of damage magnitude and spatial priorities. Physics-based models often require detailed building information unavailable at regional scale, while data-driven models may learn event-specific patterns from limited, heterogeneous observations. Moreover, spatial priorities are typically derived from absolute damage estimates without optimizing severity ranking. We develop Wind2Damage, a lightweight physics informed dual task framework for pre landfall damage prediction. It integrates a shared wind-damage physics backbone with two task specific heads: absolute damage estimation head through residual learning and relative severity ranking head through pairwise optimization. Developed using three historical hurricanes and evaluated on Hurricane Ida, the absolute head reduced deviance by 14.1 to 27.7% relative to baseline models. The ranking head improved performance by 33.1 to 79.4% over four baseline models and identified the highest-priority 10% of cells, covering 42.7% of the severely damaged buildings. These complementary outputs can inform early damage assessment planning and targeted spatial deployment.",
+    "authors": [
+      "Bo Li",
+      "Junwei Ma",
+      "Samuel Brody",
+      "Xiangpeng Li",
+      "Ali Mostafavi"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T18:04:13Z",
+    "updated": "2026-12-03T18:04:13Z",
+    "abs_url": "https://arxiv.org/abs/2612.06178",
+    "pdf_url": "https://arxiv.org/pdf/2612.06178",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06170",
+    "version": 1,
+    "title": "Numerical Replay and Majority Voting in Language-Model Review of Structural Calculation Reports",
+    "abstract": "A structural calculation report can pass routine checks and still recommend the wrong action. On synthetic linear-elastic portal-frame and continuous-beam reports, we compared three review policies. A single verifier (gpt-6.1-sol) reviewed each report alone. A three-model council combined that verifier's vote with two independent votes. A fresh call to the same verifier model received an independent displacement calculation, which we call numerical replay. On held-out reports with planted displacement errors near the project limit, the verifier given the calculation stopped release and named the faulty claim on 96 of 96 reports with a service-load displacement error, compared with 55 of 96 for the council. Its advantage was larger there than for displacement errors under alternate loading. The catch difference on alternate-loading errors was inconclusive. Replay-assisted review released more faulty reports than the council when the error was outside the check. A rule devised after collection located every hard fault using the displayed action labels and governing bending result, leaving transfer to reports without those cues untested. The assisted verifier sees the checked claim, its recalculated value and whether it matches the submitted value. The separate effects of the recalculated value, the match or discrepancy label and the identity of the checked claim remain unresolved. A validated discrepancy can support referral of the checked claim to an engineer. Claims outside the calculation still need review before release.",
+    "authors": [
+      "Shaoliang Yang",
+      "Jun Wang"
+    ],
+    "comments": "25 pages, 6 figures, 12 tables; supplementary material (21 pages) included. Code and data: https://github.com/nbbllxx0/LLM-counsel",
+    "journal_ref": "",
+    "categories": [
+      "cs.CE",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CE",
+    "published": "2026-12-03T17:58:15Z",
+    "updated": "2026-12-03T17:58:15Z",
+    "abs_url": "https://arxiv.org/abs/2612.06170",
+    "pdf_url": "https://arxiv.org/pdf/2612.06170",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06148",
+    "version": 1,
+    "title": "Revisiting Machine Learning for Koopman Operator Methods",
+    "abstract": "Koopman operator methods describe nonlinear dynamics through linear evolution in a space of observables, increasingly learned from data. Yet low prediction error alone does not establish a useful finite-dimensional Koopman representation. In particular, propagating observables with the Koopman matrix and reprojecting each predicted state back into observable space define different predictors: the latter iterates a nonlinear state-update map and does not use the full matrix. Accurate reprojected predictions can therefore arise without an approximately invariant observable space, while the spectrum of the learned matrix may not characterize the predictor actually used. We formalize this distinction by deriving how the two protocols diverge and separating the roles of state-map regression and observable-space closure in the standard training objective. We compare fixed polynomial and radial-basis dictionaries with learned multilayer-perceptron and mixed-function dictionaries at matched dimensions, with a common validation-based selection on seven dynamical systems. Under matrix-power prediction, the best learned dictionaries (trained with the one-step closure loss) and the best fixed ones perform similarly, with errors differing by less than a factor of two and no family consistently dominant. Under reprojection, rankings vary across systems: learned dictionaries lead in several cases, while a tensor-product polynomial dictionary (up to coordinate degree two) matches the best learned models for the Lorenz and Rössler systems. Where Koopman eigenvalues are known independently, no dictionary family reproduces them consistently better, emphasizing that prediction errors should be reported alongside the prediction protocol, closure residuals and spectral tests in a stated function space.",
+    "authors": [
+      "João Böger",
+      "Oskar Bohn Lassen",
+      "Niccolò Zagli",
+      "Simon Driscoll",
+      "Francisco Camara Pereira"
+    ],
+    "comments": "32 pages (24 pages main text + 8 pages supplementary material). Submitted to Chaos (if published, it will be found at https://pubs.aip.org/aip/cha). Code, data, and trained models: https://doi.org/10.5281/zenodo.24783787",
+    "journal_ref": "",
+    "categories": [
+      "nlin.CD",
+      "cs.LG",
+      "math.DS"
+    ],
+    "primary_category": "nlin.CD",
+    "published": "2026-12-03T17:41:48Z",
+    "updated": "2026-12-03T17:41:48Z",
+    "abs_url": "https://arxiv.org/abs/2612.06148",
+    "pdf_url": "https://arxiv.org/pdf/2612.06148",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06100",
+    "version": 1,
+    "title": "Nonconvex Singular-Value Shrinkage for Low-Rank Image Denoising: Global Linear Convergence and Oracle Error Bounds",
+    "abstract": "Singular value shrinkage with adaptive weights underlies many low-rank image denoising methods. Existing analyses of these methods establish monotone descent or convergence to stationary points, but no convergence rate. In this paper, we analyze adaptive weighted nuclear norm minimization (AWNNM) with folded-concave penalties. Its majorization--minimization (MM) iteration reweights and thresholds the singular values of the observation matrix $\\boldsymbol{Y}\\in\\mathbb{R}^{m\\times n}$ in closed form. The analysis hinges on the maximum concavity $L_p$ of the penalty, i.e., the Lipschitz constant of the penalty derivative. We prove that, for $L_p<1$, the iteration map is a Frobenius-norm contraction with dimension-free modulus $L_p$, so AWNNM converges linearly to a unique fixed point from any initialization. Although the penalty is nonconvex, the objective is $(1-L_p)$-strongly convex. The fixed point is thus its unique global minimizer, and the objective values converge linearly with rate $L_p^2$. Under a minimum signal strength condition, the fixed point coincides with the oracle estimator, i.e., the truncated singular value decomposition (SVD) of $\\boldsymbol{Y}$ at the true rank $r$. Its Frobenius-norm error is $O(σ\\sqrt{r(m+n)})$ with high probability for independent and identically distributed (i.i.d.) sub-Gaussian noise with variance proxy $σ^2$. A deterministic bias--noise decomposition further gives a spectrum- and rank-dependent sufficient condition under which the folded-concave error bound is smaller than those of nuclear norm minimization (NNM) and weighted NNM (WNNM). Synthetic experiments confirm the predicted rates and the loss of uniqueness at $L_p=1$, and experiments on structured images delineate the signal-strength and noise-model regimes where folded-concave shrinkage leads or trails NNM and WNNM.",
+    "authors": [
+      "Wenbin Wang",
+      "Jun Zhang",
+      "Yixin Yan",
+      "Zepeng Zhang",
+      "Peng Qiu",
+      "Hanqi Feng",
+      "Qiaochu Xing",
+      "Yuan Gao",
+      "Xin Jin",
+      "Barnabas Poczos",
+      "Li Erran Li",
+      "Wenjun Zeng"
+    ],
+    "comments": "14 pages",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T17:20:55Z",
+    "updated": "2026-12-03T17:20:55Z",
+    "abs_url": "https://arxiv.org/abs/2612.06100",
+    "pdf_url": "https://arxiv.org/pdf/2612.06100",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06026",
+    "version": 1,
+    "title": "A Pareto Front of Control Targets for the Learning Dynamics of Recurrent Neural Networks",
+    "abstract": "Controlling the learning dynamics of recurrent neural networks requires knowing which dynamical regimes to target and how to preserve them while the task is learned. We develop a theoretical framework that turns the selection of such targets into a multi-objective optimization problem with an explicit Pareto front. The front balances temporal reach---how far into the past dependencies can be learned with a given sample budget---against the stability of the modeled time-scale spectrum, while requiring sufficient responsiveness to the available controls. The construction rests on a reach--sensitivity trade-off: under stated late-training assumptions, broadening the spectrum of effective time scales extends temporal reach but weakens control responsiveness and increases the sensitivity of the modeled spectrum. The front quantifies how much stability must be surrendered for a desired increase in temporal reach. Requirements on reach and stability select a target regime; a second stage chooses its most responsive available realization. Experiments on trained gated recurrent networks support the predicted trade-off and demonstrate that selected regimes can be acquired through feedback and maintained while task learning continues. Under the same control budget, balancing these demands significantly improves timely acquisition and maintenance compared with choosing regimes solely to maximize the sensitivity of the modeled spectrum. These results establish dynamical regimes as explicit control targets and provide a foundation for developing reliable and controllable learning with formal guarantees.",
+    "authors": [
+      "Lorenzo Livi",
+      "Filippo Maria Bianchi"
+    ],
+    "comments": "first full version",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI",
+      "physics.data-an"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T16:33:29Z",
+    "updated": "2026-12-03T16:33:29Z",
+    "abs_url": "https://arxiv.org/abs/2612.06026",
+    "pdf_url": "https://arxiv.org/pdf/2612.06026",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05954",
+    "version": 1,
+    "title": "HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification",
+    "abstract": "Selecting a limited number of instances from a large set of candidate texts is challenging. Approaches based on LLMs have weaknesses for such tasks: LLMs are not interpretable, an important requirement when the decisions impact humans; LLMs may display sycophancy, where the LLM is overly positive to seek human approval; and LLMs may be sensitive to prompt injection. In this paper, we introduce the HypOC method to evaluate and classify texts in this setting. The approach conditions an LLM on the possible outcomes, running them independently, before relying on external, simple classification models, enabling interpretability and limiting sycophancy. HypOC relies on ranking to produce the final selection, as rankings are often used in these tasks and help in providing interpretable decisions. As a primary test case, we use the evaluation of submissions to AI conferences. HypOC achieves strong performance on metrics for the paper selection task, outperforming standard LLM approaches and simpler versions of our framework, while being interpretable and sycophancy-aware.",
+    "authors": [
+      "Benoît Ronval",
+      "Pierre Dupont",
+      "Siegfried Nijssen"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T15:46:37Z",
+    "updated": "2026-12-03T15:46:37Z",
+    "abs_url": "https://arxiv.org/abs/2612.05954",
+    "pdf_url": "https://arxiv.org/pdf/2612.05954",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05914",
+    "version": 1,
+    "title": "Beyond Eigenfunctions: Divergence Principal Functions for Representation Learning",
+    "abstract": "Recent work has shown that contrastive representation learning can often be understood as estimating a positive-pair, PMI-like affinity, whose spectral factorization yields useful eigenfunction representations. This paper asks what happens beyond squared-error spectral geometry. Modern representation learning objectives are rarely pure $\\ell_2$ kernel approximation objectives: they use conditional KL, InfoNCE, JS/NCE, Brier, Hellinger, least-squares ratio fitting, and other statistical discrepancies. We show that these discrepancies do not just provide alternative estimators of the same affinity; they induce different local geometries for the extraction of low-rank representations. To formalize this, we introduce divergence principal functions, a loss-consistent generalization of eigenfunctions. Eigenfunctions are recovered as the special case corresponding to squared-error geometry. For smooth discrepancies, we show that divergence principal functions locally solve a weighted spectral approximation problem, with weights given by the curvature of the divergence at the target affinity. This provides a loss-consistent bridge from positive-pair learning objectives to representation geometry and clarifies when spectral representations are appropriate and when they are mismatched to the training objective.",
+    "authors": [
+      "Ritabrata Ray",
+      "Sahil Dharod",
+      "Burak Varıcı",
+      "Nicholas M. Boffi",
+      "Pradeep Ravikumar"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "cs.AI"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T15:29:59Z",
+    "updated": "2026-12-03T15:29:59Z",
+    "abs_url": "https://arxiv.org/abs/2612.05914",
+    "pdf_url": "https://arxiv.org/pdf/2612.05914",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05912",
+    "version": 1,
+    "title": "The Price of Decoupling Recommendation and Exploration in Hybrid Policy Identification",
+    "abstract": "In fixed-confidence ($δ$) $ε$-optimal policy identification, selecting a recommendation endogenously determines which alternatives must be refuted. Given $n$ free offline trajectories, standard two-stage methods commit to an offline-favored policy before online certification. Near the certification boundary $n = \\lfloor L/I + κ\\sqrt{L} \\rfloor$ ($L = \\log(1/δ)$, offline rate $I$), where stochastic log-likelihood deficits dominate, we establish the exact $\\sqrt{L}$-scale online episode complexity for horizon-$H$ partially covered tabular MDPs over the randomized Markov policy simplex. Through covered-face transport, zero-cost policy shifts reallocate historical evidence across failure branches, and residual-direction duality characterizes the optimal joint limit $c_J$. Preserving asymptotic offline-score optimality (\\textsc{AF}) incurs a universal \\emph{price of decoupling} $1 \\le c_{\\mathrm{AF}}/c_J \\le \\bar{d}/I \\le H\\log(1/p_{\\min})/I$ (for minimum transition probability $p_{\\min}$), which simplifies to $d_*/d_{\\mathrm{bal}}$ under a single residual direction. We prove this ceiling is independently sharp in $Θ(1/I)$ and $Θ(H)$, and design parameter-free \\textsc{AS-U-MIR} algorithms that match the optimal limits. Across $55{,}500$ certified trajectories, experiments confirm theoretical convergence and uncover a negative-transfer paradox: partial offline data inflates decoupled costs over $10\\times$, while joint learning improves monotonically.",
+    "authors": [
+      "Kaixiang Wang",
+      "Zhaojiacheng Zhou",
+      "Junjie Li",
+      "Jiong Lou",
+      "Jie Li"
+    ],
+    "comments": "42pages, ML theory",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T15:29:09Z",
+    "updated": "2026-12-03T15:29:09Z",
+    "abs_url": "https://arxiv.org/abs/2612.05912",
+    "pdf_url": "https://arxiv.org/pdf/2612.05912",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05874",
+    "version": 1,
+    "title": "Cutivis: Multimodal Decision Making for Dermatological Disease Recognition and Diagnostic Support",
+    "abstract": "Skin diseases are common, and patients often assess skin lesions themselves before deciding whether to seek medical care. We frame this initial assessment as a set of closed-ended questions about a dermatological photograph, each requiring an answer together with an associated confidence. In this work, we present Cutivis, the first decision model specialized for dermatology. It is obtained by further post-training JEV-27B-VL, a decision model built on the Qwen3.8-27B backbone. For each user-submitted image-based query, Cutivis computes a probability distribution over the candidate answers in a single causal forward pass. We evaluate Cutivis on six question types built from Derm1M: three in a multiple-choice format and three in a yes/no format. Extensive experiments demonstrate that our Cutivis achieves the highest overall accuracy in both formats and the best calibration across all reported calibration metrics. Moreover, under an answer-or-defer rule, Cutivis answers only the 50% of multiple-choice questions for which its predictions have the highest confidence, achieving 98.96% accuracy on this subset. For the remaining questions, it recommends clinical consultation. These findings suggest that confidence-guided responses could support dermatological triage and help patients with mild skin conditions assess and manage their symptoms.",
+    "authors": [
+      "Shuming Jiang",
+      "Hao Xie",
+      "Xiandong Li",
+      "Zheng Zhang",
+      "Yiyi Yao",
+      "Feng Tang",
+      "Siyu Chen",
+      "Yujin Wang",
+      "Luning Wang",
+      "Shiao Xie",
+      "Jin Bu",
+      "Bo Yuan"
+    ],
+    "comments": "14 pages, 5 figures, 6 tables",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T15:09:29Z",
+    "updated": "2026-12-03T15:09:29Z",
+    "abs_url": "https://arxiv.org/abs/2612.05874",
+    "pdf_url": "https://arxiv.org/pdf/2612.05874",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05829",
+    "version": 1,
+    "title": "HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis",
+    "abstract": "Modeling personal financial risk often relies on both customer profile and temporal financial records, which together constitute hybrid financial data. Though highly valuable, access to such data is often restricted by privacy regulations and institutional data silos, creating a paramount need for high-fidelity synthetic financial data generation. A key challenge of such data generation lies in preserving the structural dependencies between customer profile attributes and temporal financial records, which most existing generative paradigms do not explicitly model. To address this challenge, we propose HyFi-Flow, an end-to-end model for dependency-preserving latent generation of hybrid financial data. HyFi-Flow leverages a gated dependency-aware attention mechanism and latent flow matching to learn dependency-aware latent representations and generate synthetic samples while preserving structural dependencies between customer profile attributes and temporal financial records. This work provides a new perspective on hybrid financial data synthesis by explicitly treating dependency preservation as a central objective rather than an implicit consequence of generation. Extensive experiments on two large-scale public datasets (Home Credit and Fannie Mae) and a real-world proprietary financial dataset show that HyFi-Flow delivers the strongest overall performance among competitive baselines, attaining the most top-two rankings across distributional fidelity, temporal consistency, structural dependency preservation, and downstream predictive utility. Ablation studies further demonstrate the effectiveness of the proposed design and the contribution of individual components.",
+    "authors": [
+      "Yayun Xu",
+      "Yongqing Zheng",
+      "Chunyan Miao",
+      "Yuliang Shi",
+      "Yuehan Su",
+      "Di Wang"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T14:41:45Z",
+    "updated": "2026-12-03T14:41:45Z",
+    "abs_url": "https://arxiv.org/abs/2612.05829",
+    "pdf_url": "https://arxiv.org/pdf/2612.05829",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05764",
+    "version": 1,
+    "title": "When Does Separable Structure Pay? Restriction Cost and a Predicted Crossing Size in Noise-Weighted Reconstruction",
+    "abstract": "Multichannel detectors can reconstruct pulses by projecting noise-whitened records onto a learned subspace. Restricting that subspace to a channel-by-time product, so that channels share temporal shapes, cuts parameters (191 versus 2268 in our pulse-template example) but can exclude channel-dependent shapes. When does the restriction pay at training size $N$? In coordinates whitened by the true noise covariance, the restricted-minus-unrestricted risk splits exactly into an approximation cost and two estimation terms. The cost has a lower bound, computable before any fit from the clean-signal second moment, that is zero exactly when the optimum is separable. For a positive cost, a first-order expansion predicts a crossing size $N^\\star$ below which the product subspace should win. On a simulated pulse-template generator, $N^\\star$ was computed from the best-found product optimum and fixed before the confirmation fits; in two geometries restriction won at $N^\\star/4$ and $N^\\star/2$ and lost at $2N^\\star$ and $4N^\\star$, as prespecified. On a fixed-spectrum generator, Kronecker shrinkage beat both classes at strongly nonseparable optima and lost at separable ones. On measured MEG noise with injected signals, restriction won for separable signals as preregistered, but the crossing test was inconclusive and two predictions carried over from simulation failed. Amplitude and energy resolution were not measured. $N^\\star$ is thus a design-stage forecast, computable from a simulator and a noise model; empirical selection is still needed once data exist.",
+    "authors": [
+      "Dowling Wong",
+      "Markus Klute"
+    ],
+    "comments": "19 pages, 5 figures, 6 tables; supplement (92 pages) as ancillary file; submitted to Machine Learning: Science and Technology",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "physics.data-an",
+      "stat.ML"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T14:12:39Z",
+    "updated": "2026-12-03T14:12:39Z",
+    "abs_url": "https://arxiv.org/abs/2612.05764",
+    "pdf_url": "https://arxiv.org/pdf/2612.05764",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05680",
+    "version": 1,
+    "title": "Guará 0.8B: A Small Language Model for Brazilian Contexts",
+    "abstract": "We present Guará 0.8B, a small language model for Brazilian contexts obtained through continued pretraining and instruction tuning of Qwen3.5 0.8B Base. Its recipe combines a configured 50-million-token Aurora-PT adaptation stage with one billion serialized instruction tokens, balancing general assistance, reasoning, code, tool-oriented interaction, retrieval, structured output, and Brazilian examination contexts. The resulting text model contains 752 million parameters. We compare it with five compact instruction models using nine Portuguese-harness tasks and 44 tasks from a modified PoETa V2 execution, auditing 318 model-task artifacts. Guará achieves the highest observed ENEM and OAB accuracy and HateBR macro-F1 in the Portuguese harness among these comparators; documented examination-source overlap prevents interpreting the ENEM and OAB results as evidence of generalization to unseen questions. Modified-PoETa results extend the profile to code descriptions, reasoning, and proverbs. We document completed task coverage, dataset substitutions, output-scoring sensitivity, and corrected similarity scoring rather than treating the execution as an official leaderboard result. All six models use the modified PoETa protocol. The study presents a reproducible compact-model recipe and a task-dependent evaluation profile; documented examination-source overlap, absent ablations, and protocol differences limit causal and generalization claims.",
+    "authors": [
+      "Wandemberg Gibaut",
+      "Pedro Augusto Luiz"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.CL",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CL",
+    "published": "2026-12-03T13:33:14Z",
+    "updated": "2026-12-03T13:33:14Z",
+    "abs_url": "https://arxiv.org/abs/2612.05680",
+    "pdf_url": "https://arxiv.org/pdf/2612.05680",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05662",
+    "version": 1,
+    "title": "CoReSplat: Coverage-Aware Scaffold Refinement for Feed-Forward 3D Gaussian Splatting",
+    "abstract": "Query-based feed-forward 3D Gaussian reconstruction enables flexible primitive placement with a fixed query budget. Its effectiveness depends on allocating these queries to cover image observations and aggregating multi-view evidence through appropriate geometric relationships. We present CoReSplat, a Coverage-Aware Scaffold Refinement framework with two complementary designs. Angular Coverage Sampling (ACS) constructs a depth-derived scaffold by prioritizing large angular gaps across input views, promoting more even image-space coverage. Scene-Ray Geometric Attention (SRGA) uses Scene-Ray RoPE to encode relative scene layout through global positions in self-attention and query-image correspondence through camera-local directions in cross-attention, complemented by an angular bias. Queries refine Gaussian positions through 3D offsets scaled by local scaffold spacing, and the predicted centers update spatial references for appearance retrieval. This couples geometric refinement with evidence aggregation while maintaining a fixed primitive budget. On DL3DV-Benchmark, CoReSplat achieves the lowest LPIPS among evaluated methods in both pose-conditioned and pose-free settings with 2, 4, and 12 input views. In the pose-conditioned setting, it leads all three metrics at every input-view count and improves PSNR by 1.19-1.72 dB over the strongest baseline. Project page: https://zhroyn.github.io/coresplat_page",
+    "authors": [
+      "Haoren Zheng",
+      "Ruisi Zhao",
+      "Zechuan Zhang",
+      "Zongxin Yang",
+      "Yi Yang"
+    ],
+    "comments": "20 pages, 11 figures",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T13:17:14Z",
+    "updated": "2026-12-03T13:17:14Z",
+    "abs_url": "https://arxiv.org/abs/2612.05662",
+    "pdf_url": "https://arxiv.org/pdf/2612.05662",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05599",
+    "version": 1,
+    "title": "Learning Along the Way: Student-State Supervision for Interactive Gigapixel Pathology Image Reasoning",
+    "abstract": "Interactive reasoning over gigapixel whole-slide images (WSIs) requires agents to seek visual evidence across vast regions and make decisions through multiple interactions. Training such agents is challenging, as coordinate-based navigation requires models to jointly handle spatial localization and diagnostic reasoning, with localization errors potentially affecting subsequent decisions. Meanwhile, teacher-trajectory imitation provides limited supervision for the states students encounter. We introduce STAGER (Student-state Training with Aligned Guidance for Evidence-Grounded Reasoning), a student-state-aligned training framework that decouples spatial retrieval from agent reasoning through a frozen vision-language retriever. Rather than imitating complete teacher trajectories, STAGER provides guidance from a stronger teacher at student-visited states, followed by outcome-based reinforcement learning. Across five WSI tasks, STAGER's student-state supervision outperforms teacher-trajectory imitation on both 9B and 4B agents. With subsequent GRPO refinement, STAGER achieves up to 44.77% Macro accuracy for a 9B agent (vs. 35.25% untuned), comparable to an unadapted 35B agent (44.99%) under the same retrieval interface. Behavioral and fixed-evidence analyses further suggest that these gains extend beyond evidence selection to more effective reasoning and decision-making from visual observations.",
+    "authors": [
+      "Yicong Wu",
+      "Mingyuan Li",
+      "Hans Moen",
+      "Shaoxiong Ji"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T12:43:19Z",
+    "updated": "2026-12-03T12:43:19Z",
+    "abs_url": "https://arxiv.org/abs/2612.05599",
+    "pdf_url": "https://arxiv.org/pdf/2612.05599",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05538",
+    "version": 1,
+    "title": "Implementation Variability Makes Sepsis-3 an Inconsistent Measuring Model for Early AI Prediction on Clinical Data",
+    "abstract": "Electronic health records (EHRs) have enabled AI-assisted early disease prediction. Most approaches apply consensus definitions to future clinical values and train models to predict the resulting labels from earlier observations. Using Sepsis-3 as example, we show that measurement variability limits consensus-based approaches. We distinguish variability in fundamental clinical measurements from implementation variability in derived measurement functions, including suspected infection (SI), organ dysfunction (OD), and sepsis onset. A variance component analysis of an inter-definition comparison identifies SI as primary contributor, followed by sepsis onset and OD. Similar patterns emerge when comparing Sepsis-3 implementations with site-specific expert labels. This disagreement propagates to machine learning: models trained on Sepsis-3 labels significantly underperform expert-trained models by up to 18 AUROC and 13 F1 points against ground-truth labels. Measurement variability has two consequences: Published AI results are difficult to compare because seemingly identical Sepsis-3 labels differ across studies. Discrepancies between Sepsis-3 and expert labels reduce predictive performance on site-specific ground-truth. We show that aligning implementations with expert labels reduces the gap to 3 AUROC points and 2 F1 points, however, there is no unique best definition for diagnostic and prognostic tasks. Thus, transparent reporting of implementations is essential for reproducibility and comparability in AI research.",
+    "authors": [
+      "Jan Mackensen",
+      "Michael Staniek",
+      "Yutong He",
+      "Verena Schneider-Lindner",
+      "Stefan Riezler"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI",
+      "cs.LG"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T11:53:16Z",
+    "updated": "2026-12-03T11:53:16Z",
+    "abs_url": "https://arxiv.org/abs/2612.05538",
+    "pdf_url": "https://arxiv.org/pdf/2612.05538",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05529",
+    "version": 1,
+    "title": "Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+    "abstract": "AI agents can now perform much of the work that once required domain expertise, but being able to perform a task does not make it delegable. We ask what determines whether expert work can be delegated to an agent. Our hypothesis is that competence alone does not decide it: a task can also leave open decisions that its information does not settle. We treat competence as a property of the agent's configuration, which has three levers: the model's weights, the context it is given, and the procedure it must follow. We call what a configuration lacks a competence barrier, and a decision the task leaves open, where every alternative fits what it states, a discretion barrier. We test this on a benchmark of expert work with a measurable outcome: agents rebuild the patient cohort of a published clinical study from a raw electronic health record database, and a deterministic scorer recomputes the study's baseline-characteristics table from the rows they submit. Three base models each run as a general-purpose agent, with practitioner-written context, and with an enforced procedure on top. General-purpose agents are already substantially competent, and better models and engineering lower the competence barriers that remain, though whether context and procedure help or hurt depends on the model. What remains belongs to the task rather than to the agent: whether a published value is reproduced depends far more on which value it is than on the configuration, and runs diverge where a study admits more than one reading. Such choices are settled not by more knowledge or skill but by an authorized decision: delegability is a relation among the agent's configuration, the task, and the person who delegates it and bears the responsibility. This suggests that improving it rests on the right scenario, the right discretion, and the right level of abstraction.",
+    "authors": [
+      "Yao Wang",
+      "Bingkun Zhao",
+      "Jun Yan"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T11:48:00Z",
+    "updated": "2026-12-03T11:48:00Z",
+    "abs_url": "https://arxiv.org/abs/2612.05529",
+    "pdf_url": "https://arxiv.org/pdf/2612.05529",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05422",
+    "version": 1,
+    "title": "GAPMem: Boundary-First Graph-Constrained Preference Memory Formation for Personalized LLM Agents",
+    "abstract": "Personalized large language model (LLM) agents must decide which user preferences to retain and when those preferences apply. GAPMem is a boundary-first, graph-constrained framework for preference memory formation and retrieval. It distinguishes explicit preferences extracted from dialogue from implicit preferences consolidated from existing memories, links preferences to source evidence and observed context, and encodes applicability, exclusions, conflicts, and updates through typed graph relations. Boundary constraints filter preferences before activation and ranking. We report an exploratory retrieval study on three CUPID cases, comparing a full-history LLM with raw-memory, raw-plus-scenario, evidence-based preference, and scenario-aware preference retrieval. Scenario-aware preference retrieval achieved an F1 of 0.8235. Evidence-based retrieval achieved strict checklist coverage of 1.0000 across three cases and an F1 of 0.6667 on two scored cases. Adding scenario-aware retrieval to raw memory increased F1 from 0.3333 to 0.4667. These descriptive results are limited to a small case set with model-based judgments and incomplete reproducibility records. They do not independently validate graph constraints, boundary-first admission, or end-to-end personalization.",
+    "authors": [
+      "Tao Yu",
+      "Deliang Wen",
+      "Ke Sun",
+      "Yu Wang"
+    ],
+    "comments": "13 pages, 2 figures, 2 tables",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T10:25:09Z",
+    "updated": "2026-12-03T10:25:09Z",
+    "abs_url": "https://arxiv.org/abs/2612.05422",
+    "pdf_url": "https://arxiv.org/pdf/2612.05422",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05414",
+    "version": 1,
+    "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+    "abstract": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM calls, raw repositories compile into a normalized 12-definition subject-document ontology whose sentence-scoped SubjectMention incidences raise complete gold-chain connectivity to 88.1%, 69.1%, and 88.9% on MuSiQue, 2WikiMultiHopQA, and HotpotQA. Over this single ontology, Ontology-RAG exposes two modes: Light Mode evaluates one fixed VirtualSet expression across every corpus with zero query LLM calls via residual-gated bipartite propagation and lazy edge-sentence provenance in VirtualSet.rerank; Heavy Mode performs multi-round receiver-typed VirtualSet traversal with pre-execution Generic Constraints Projection (GCP) self-type (~this) inference and member-guided repair. Across 3,000 Wikipedia queries, Light Mode reaches 86.48% macro Recall@5 (+12.64 pp EM / +13.98 F1 in same-reader QA) and Heavy Mode reaches 94.81% Recall@5 (74.36 F1, 1,000 queries); on 2,255 MultiHop-RAG news queries, Light Mode transfers zero-shot at 78.45% Hits@4 (leading Inference at 83.33%) while ontology-free Entitir Hybrid+Rerank+Div. leads explicit-clause queries at 80.71%.",
+    "authors": [
+      "Qunhui Zhang"
+    ],
+    "comments": "14-page IEEE TKDE manuscript (arXiv AutoTeX pagination may differ) with 3 figures, 3 tables, and 1 algorithm; 3-page ancillary supplement at anc/supplement.pdf. Reproducibility artifact v1.1.0: https://github.com/WillCaptain/Ontology-RAG and https://doi.org/10.5281/zenodo.24773623",
+    "journal_ref": "",
+    "categories": [
+      "cs.IR",
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.IR",
+    "published": "2026-12-03T10:18:10Z",
+    "updated": "2026-12-03T10:18:10Z",
+    "abs_url": "https://arxiv.org/abs/2612.05414",
+    "pdf_url": "https://arxiv.org/pdf/2612.05414",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05380",
+    "version": 1,
+    "title": "EchoMem: Evaluating Implicit Associations in Long-Term Conversational Assistants",
+    "abstract": "Memory systems help conversational assistants personalize responses using past interactions. However, the connection between a past memory and the current request is often unstated. This unstated connection is known as an implicit association. Existing benchmarks cover a limited range of implicit association types. They also provide limited evaluation across the memory pipeline. To address these gaps, we introduce EchoMem, a benchmark of 1,309 instances with conversation histories up to 193K tokens. Drawing on regulatory focus theory, EchoMem organizes implicit associations into constraint-oriented (C) and optimization-oriented (O) categories across nine subtypes. Each instance pairs a current request with a target memory and a bridging relation that explains why the memory should inform the response. For evaluation, instance-specific rubrics score end-to-end responses, while stage-wise metrics assess memory retention, delivery, and utilization. We evaluate 11 systems spanning four memory architecture families. On average, systems retain 98.1% of eligible target memories in the store but achieve an effective delivery rate of only 52.4%. Even after full delivery, memories are not always effectively utilized, with C associations achieving higher utilization than O associations. Our code and benchmark are available at https://github.com/Collab-Gen/EchoMem.",
+    "authors": [
+      "Ruofan Hu",
+      "Weijie Chen",
+      "Rongsheng Zhang",
+      "Yidan Lin",
+      "Shengyang Xu",
+      "Tangjie Lv",
+      "Tao Jin",
+      "Zhou Zhao"
+    ],
+    "comments": "22 pages (8 pages main text), 4 figures, 20 tables. Code and benchmark: https://github.com/Collab-Gen/EchoMem",
+    "journal_ref": "",
+    "categories": [
+      "cs.CL",
+      "cs.IR"
+    ],
+    "primary_category": "cs.CL",
+    "published": "2026-12-03T09:59:56Z",
+    "updated": "2026-12-03T09:59:56Z",
+    "abs_url": "https://arxiv.org/abs/2612.05380",
+    "pdf_url": "https://arxiv.org/pdf/2612.05380",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05377",
+    "version": 1,
+    "title": "Whose Taste Is It Anyway? How Visual Preference Models Represent Individuals",
+    "abstract": "Personalized visual systems must account for differences in taste while learning from limited judgments. We examine how the construction of taste profiles shapes their ability to represent individuals through secondary analyses of PAMELA aesthetic ratings, complemented by TASTE designer rankings. Personal models improve pairwise prediction over task-specific population references by 5.2 percentage points on PAMELA and 2.3 on TASTE, with benefits varying across people. Profile repeatability relates to these gains retrospectively but does not establish useful prediction of individual benefit from a short history. Regrouping identical recorded judgments into tighter comparison sets reduces both repeatability and accuracy on an unchanged test set. An exploratory evaluation with 58 PAMELA participants finds person-specific predictive information in written profiles, without detectable gains from intermediate image descriptions or explicit domain organization. We contribute an empirical account of how preference representations and evidence organization shape personalization, informing the evaluation of visual systems that act on individual taste.",
+    "authors": [
+      "Selin Dursun",
+      "Mian Irtiza Aftab",
+      "Safi Ullah",
+      "Dünya Baradari",
+      "Pattie Maes"
+    ],
+    "comments": "39 pages, 12 figures; includes appendices",
+    "journal_ref": "",
+    "categories": [
+      "cs.HC",
+      "cs.LG"
+    ],
+    "primary_category": "cs.HC",
+    "published": "2026-12-03T09:57:15Z",
+    "updated": "2026-12-03T09:57:15Z",
+    "abs_url": "https://arxiv.org/abs/2612.05377",
+    "pdf_url": "https://arxiv.org/pdf/2612.05377",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05372",
+    "version": 1,
+    "title": "Fast Reaction Energetics and Pathway Ranking at Coupled-Cluster Accuracy",
+    "abstract": "Predicting kinetics and selectivity across competing reaction pathways demands accurate relative transition-state energies, as small barrier errors can invert pathway ordering and shift rate constants by orders of magnitude. Coupled-cluster theory delivers the required accuracy, yet its steep computational cost prohibits routine evaluation across reaction networks and large organic molecules. Here we present PARC (Pathway Ranking at Coupled-Cluster Accuracy), an interatomic potential fine-tuned from the pretrained UMA model solely on CCSD(T)-F12a total energies of 9,534 small gas-phase reactions from the revisited RDB7 dataset. PARC predicts thermodynamically consistent forward barriers, backward barriers, and reaction energies, achieving mean absolute errors (MAEs) below 1 and 0.3 kcal/mol for barriers and reaction energies, respectively. For reactants excluded from training, PARC correctly ranks 97% of competing pathway pairs separated by 2-5 kcal/mol. Moreover, the signed barrier difference between pretrained UMA and PARC provides a reference-free diagnostic that identifies transition states with difficult electronic structure from geometries alone. Despite training exclusively on reactions with at most seven heavy atoms, PARC transfers to 224 external barriers with transition states of up to 63 atoms, outperforming ωB97M-V/def2-TZVPD while running up to 5,900 times faster. Paired with published thermal and solvent corrections, PARC reproduces experimental solution-phase activation free energies with an MAE of 1.92 kcal/mol (vs 2.97-4.47 kcal/mol for four density functionals) and predicts an 81% Diels-Alder endo fraction (vs 51% for B3LYP), closely matching experiment (79%). PARC thus breaks the density-functional accuracy ceiling of foundation interatomic potentials, making coupled-cluster-level reaction kinetics and selectivity practical across realistic molecular scales.",
+    "authors": [
+      "Xinyi Wu",
+      "Xiao Liu",
+      "Martin Head-Gordon",
+      "Lixue Cheng",
+      "Zhilong Song"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cond-mat.mtrl-sci",
+      "cs.AI"
+    ],
+    "primary_category": "cond-mat.mtrl-sci",
+    "published": "2026-12-03T09:54:13Z",
+    "updated": "2026-12-03T09:54:13Z",
+    "abs_url": "https://arxiv.org/abs/2612.05372",
+    "pdf_url": "https://arxiv.org/pdf/2612.05372",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05340",
+    "version": 1,
+    "title": "MechParser: A Vision-Language Framework for Parsing Chemical Reaction Mechanism Diagrams",
+    "abstract": "Reaction mechanisms are central to understanding chemical reactivity, guiding reaction prediction, synthesis design, and selectivity rationalization. In chemistry literature, they are universally depicted as curved electron-pushing arrows that capture stepwise electron flow and bond changes. Yet, this vast knowledge remains trapped in unstructured diagrams, forcing data-driven modeling to rely on small or template-expanded datasets. We introduce MechParser, a vision-language framework that converts mechanism diagrams into SM-SMARTS (Sequential Mechanism-Aware SMARTS), a representation encoding electron flow and atom state changes as a cumulative string sequence. At its core, MechParser-VL applies a left-right visual prompt design (arrow diagram alongside an atom-indexed reference) to separate dynamic arrow reasoning from static atom identification, and is trained via a four-stage curriculum on over 300K samples from a geometry-aware synthetic data pipeline and an expert-annotated real-world dataset. On both synthetic and real-world benchmarks, MechParser-VL substantially outperforms zero-shot proprietary and open-source VLMs, and controlled comparisons with task-adapted baselines on the same backbone and data trace its margin to the visual prompt and staged curriculum. By standardizing visual mechanisms into machine-readable data, MechParser lays the groundwork for constructing large-scale mechanism databases from the chemical literature, which in turn can support the training of advanced mechanism-centric models on authentic mechanistic data. Code, model weights and data are available at https://github.com/CYF2000127/MechParser.",
+    "authors": [
+      "Yufan Chen",
+      "Shing Hin Lu",
+      "Yujian Yuan",
+      "Ching Ting Leung",
+      "Hanyu Gao"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.CV",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CV",
+    "published": "2026-12-03T09:35:01Z",
+    "updated": "2026-12-03T09:35:01Z",
+    "abs_url": "https://arxiv.org/abs/2612.05340",
+    "pdf_url": "https://arxiv.org/pdf/2612.05340",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05334",
+    "version": 1,
+    "title": "Spectral Parameterization Reveals a Dissociation Between Chronological Age Prediction and Clinical Discrimination in EEG Brain-Age Modeling",
+    "abstract": "Electroencephalography (EEG) brain-age models fit chronological age regressions on reference cohorts and evaluate the residual brain-age gap (BAG) as a clinical marker. Whether lower chronological age error improves clinical discrimination remains unresolved, and patient cohorts frequently exhibit negative BAGs. We examined how separating aperiodic 1/f background activity (including spectral knee frequency) from periodic oscillatory peaks affects age prediction and case-control discrimination across 3,812 participants from TUAB (N=2,314), TDBRAIN V3.1 (N=1,299), and LEMON (N=199). On TUAB, four converged raw-waveform deep networks achieved the lowest normal-test mean absolute error (MAE, 7.92 to 8.83 yr) alongside near-chance clinical discrimination (negative-BAG ROC AUC, 0.461 to 0.563). Conversely, parameterized spectral models preserved within-cohort discrimination (combined random forest AUC 0.727; aperiodic knee Ridge five-fold cross-validation AUC 0.747; knee frequency alone without explicit missingness indicators, 0.715), with comparable discrimination from direct age-residualized aperiodic parameters. Trajectory analysis and controlled 1/f whitening supported training-dependent attenuation of early-epoch aperiodic alignment in raw deep models. Locally fitted TDBRAIN models replicated transdiagnostic aperiodic discrimination (sex- and age-matched within 5 yr, AUC 0.712 to 0.780), whereas evaluated zero-shot TUAB-to-TDBRAIN spectral models showed near-chance clinical discrimination (0.473 to 0.535) despite LEMON healthy young-versus-older discrimination (0.907). Normal-only anomaly detection (0.798) achieved a higher AUC than scalar BAG. These findings support evaluating chronological age accuracy and clinical discrimination as distinct objectives in EEG normative modeling.",
+    "authors": [
+      "Jasmeet Singh Bindra",
+      "Siddharth Panwar"
+    ],
+    "comments": "12 pages (8-page main manuscript and 4-page supplementary material), 5 figures",
+    "journal_ref": "",
+    "categories": [
+      "eess.SP",
+      "cs.LG",
+      "q-bio.NC"
+    ],
+    "primary_category": "eess.SP",
+    "published": "2026-12-03T09:30:36Z",
+    "updated": "2026-12-03T09:30:36Z",
+    "abs_url": "https://arxiv.org/abs/2612.05334",
+    "pdf_url": "https://arxiv.org/pdf/2612.05334",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05279",
+    "version": 1,
+    "title": "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+    "abstract": "Hand contact force is fundamental to grasping and manipulation, and its estimation supports prosthetic control, immersive interaction, and robot learning. Forearm surface electromyography (sEMG) offers a non-invasive alternative to instrumented gloves and force plates. However, surface electrodes record mixed motor-unit activity and only partially observe the physiological state that generates force. Thus, an sEMG observation can be compatible with multiple per-region force outcomes, whereas existing deterministic regressors return only a single estimate. To address this, we present \\textbf{FlowForce}, a conditional flow-matching framework that jointly trains an sEMG encoder and a velocity field for stochastic force estimation. A locally consistent mean-velocity head retains stochastic sampling while reducing each prediction to a single forward pass. Across three public benchmarks spanning 8 to 64 sEMG channels, FlowForce outperforms all evaluated sEMG-only baselines in both point accuracy and probabilistic scoring. The improvement extends to cross-subject and cross-task transfer. On the PiMForce benchmark, FlowForce also surpasses the camera-assisted baseline under the standard evaluation protocol. Per-region analysis further shows that gains concentrate at palm regions, where forearm muscle activation is especially spatially mixed in surface recordings. Overall, learning force distributions better accommodates the variability of sEMG-to-force mapping while maintaining point accuracy and inference speed. Code is available at https://github.com/QIFENGA/FlowForce",
+    "authors": [
+      "Han Xu",
+      "Yu Zhu"
+    ],
+    "comments": "22 pages, 12 figures",
+    "journal_ref": "AAAI 2027",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T09:00:37Z",
+    "updated": "2026-12-03T09:00:37Z",
+    "abs_url": "https://arxiv.org/abs/2612.05279",
+    "pdf_url": "https://arxiv.org/pdf/2612.05279",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05255",
+    "version": 1,
+    "title": "ETHOS-flex: Autoregressive Generation of Irregular, Mixed-Type Clinical Event Sequences",
+    "abstract": "Autoregressive models of electronic health records (EHRs) often represent event codes, times, and numerical measurements as separate discrete tokens, increasing sequence length and losing information through discretization. We introduce ETHOS-flex, which reads and generates event times and numerical measurements as continuous values in their original units and fuses the code, time, and value of each event into a single sequence position. On MIMIC-IV, ETHOS-flex improves over ETHOS across zero-shot outcome prediction and laboratory tasks while requiring approximately two-fifths of the inference compute. Controlled experiments show that continuous value outputs improve laboratory prediction and the fused event representation benefits outcome prediction, whereas continuous time has only small effects relative to discrete intervals.",
+    "authors": [
+      "Patrick Tirler",
+      "Paul Elbers",
+      "Patrick Rockenschaub"
+    ],
+    "comments": "29 pages, 6 figures, 11 tables",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T08:42:03Z",
+    "updated": "2026-12-03T08:42:03Z",
+    "abs_url": "https://arxiv.org/abs/2612.05255",
+    "pdf_url": "https://arxiv.org/pdf/2612.05255",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05227",
+    "version": 1,
+    "title": "PandaProbe: Agents That Learn from Mistakes by Revising Their Own Rules",
+    "abstract": "As frontier models grow more capable, AI agents carry out longer workflows, use a wider range of tools, and read or modify critical data. In settings such as health care, defense, and finance, a single wrong action can be costly, and interactions across steps can produce failures that developers did not anticipate. We present PandaProbe, an open-source platform that combines tracing, evaluation, and reflection to help agents learn from such failures. When an evaluation flags a failure, the PandaProbe SDK returns the evidence to the same agent, which can examine its actions and propose a revision to its operating rules. The agent cannot approve its own revisions. A revision reaches later executions only after validation, which compares verified outcomes from matched executions with and without the change or, through forward validation, how often subsequent sessions are flagged. Accepted rules remain available for retrieval and can themselves be revised when new failures expose their limits, so the agent refines its guidance across sessions without retraining the model. We compare a baseline agent with the same agent using PandaProbe across four open-weight models, all three $τ^2$-bench domains, and a 10-task Terminal-Bench sample, with four trials per task, relying primarily on forward validation to preserve each benchmark's original setup. In all 16 paired comparisons, PandaProbe achieved a higher mean benchmark score than the baseline and solved a larger fraction of tasks on all four trials ($\\mathrm{pass}^4$). First-trial success improved in eight comparisons. On $τ^2$-bench retail, Kimi K2.5's $\\mathrm{pass}^4$ rose from 7.9% to 21.1%. On the Terminal-Bench sample, GPT-OSS 20B's mean score rose from 0.2360 to 0.3148, a 33.4% relative gain. These gains came with 2.81x the baseline's reported model spend and a median 7.22x increase in time per trial.",
+    "authors": [
+      "Sina Tayebati"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T08:25:12Z",
+    "updated": "2026-12-03T08:25:12Z",
+    "abs_url": "https://arxiv.org/abs/2612.05227",
+    "pdf_url": "https://arxiv.org/pdf/2612.05227",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05226",
+    "version": 1,
+    "title": "When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval",
+    "abstract": "We study a checkout interface that lets a purchase assistant retrieve buyer approval before requesting payment. For synthetic checkouts, we log retrieval before a fixed-rule guard permits or blocks payment. Two equally likely buyer histories can share an abbreviated display yet require opposite actions. Without distinguishing evidence, a policy with randomness independent of the hidden history incurs at least one expected error per pair. Qwen and Gemma each forwarded all six hidden substitutions, merchant or order changes omitted from the display, without reading approval. Mistral read all six approvals and still forwarded them. Full approval removed all six errors for Qwen and Gemma while preserving all ten eligible continuations. In one paid hosted run, Gemma 4 31B and Nemotron 3 Ultra answered both histories in each abbreviated pair identically without lookup, making six errors on six pairs each: Gemma forwarded all six hidden substitutions; Nemotron forwarded four and held both histories in the other two. Neither forwarded any with full approval. On twelve new checkout pairs, Qwen and Gemma each handled nine correctly with inline approval and all twelve with a separate prefetched record of the same facts. Mistral handled two with either full-information view. With abbreviated displays and required function selection, hosted Ling 3.2 Flash requested all sixteen ambiguous records and held all seven visibly invalid checkouts yielding a first action. Four of 24 trials remained unresolved. A verified yes/no identity-match bit withheld all six alternative buyer identifiers from Qwen and Gemma through their final decisions; Mistral retrieved all six. Checks reconciled 284 released test transfers on disposable ledgers and traced eight fresh model decisions through a local merchant order book. Auditing only settled payments would miss unsupported requests and unnecessary disclosure.",
+    "authors": [
+      "Shengwei You",
+      "Aditya Joshi",
+      "Andrey Kuehlkamp",
+      "Jarek Nabrzyski"
+    ],
+    "comments": "14 pages, 4 figures. Replication package included as an ancillary file",
+    "journal_ref": "",
+    "categories": [
+      "cs.CR",
+      "cs.AI",
+      "cs.MA"
+    ],
+    "primary_category": "cs.CR",
+    "published": "2026-12-03T08:24:43Z",
+    "updated": "2026-12-03T08:24:43Z",
+    "abs_url": "https://arxiv.org/abs/2612.05226",
+    "pdf_url": "https://arxiv.org/pdf/2612.05226",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05209",
+    "version": 1,
+    "title": "Synthesis of Integrated Bragg Gratings via Deep Learning",
+    "abstract": "The synthesis of Integrated Bragg Gratings (IBGs) refers to the process of determining their physical structure from a target spectral response. Traditionally, this problem has been addressed using iterative methods, which reconstruct an intermediate grating profile from the spectral data, requiring an additional step to obtain the physical geometry. However, these approaches face additional challenges in high-index-contrast integrated platforms such as silicon-on-insulator (SOI), where strong chromatic dispersion and a wavelength-dependent effective index must be accurately accounted for. In this work, we propose a framework based on deep learning for IBG synthesis in SOI that uses a convolutional neural network to predict physical grating parameters directly from the target spectral response, including both reflectivity and phase, operating as a fast complement to existing iterative methods. The forward problem is addressed using the Effective Refractive Index-based Transfer Matrix Method (ERI-TMM), which enables efficient and accurate generation of the training dataset. Validation on test cases demonstrates that the predicted designs successfully reproduce the target spectral responses.",
+    "authors": [
+      "José Ángel Praena",
+      "Guillermo Gil",
+      "Fernando Caballero",
+      "Luis Merino",
+      "Alejandro Carballar"
+    ],
+    "comments": "10 pages, 8 figures, 7 tables. Submitted to IEEE Photonics Journal (manuscript PJ-016683-2026)",
+    "journal_ref": "",
+    "categories": [
+      "physics.optics",
+      "cs.LG"
+    ],
+    "primary_category": "physics.optics",
+    "published": "2026-12-03T08:15:43Z",
+    "updated": "2026-12-03T08:15:43Z",
+    "abs_url": "https://arxiv.org/abs/2612.05209",
+    "pdf_url": "https://arxiv.org/pdf/2612.05209",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05134",
+    "version": 1,
+    "title": "GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?",
+    "abstract": "Function-conditioned protein design maps a functional specification to a protein sequence. Benchmarks report alignment and foldability alongside novelty and diversity. These measurements do not identify whether a high alignment score reflects target response, reference overlap, or compatibility with many specifications. On public PDFBench outputs, exact retrieval outscores the evaluated generators on alignment in both task settings. Conversely, unconditioned protein language models largely clear the reference gate while ranking their assigned specification near chance. We introduce GROVE, a candidate-level diagnostic vector with two complementary audits. Reference control tests target preference over a fixed control together with a declared-reference gate; same-task target ranking compares the assigned specification against the full task pool. Structural and annotation evidence remain separate supporting diagnostics. InterPro conditioning improves average target ranking across two scorers and a separate three-seed generation experiment. However, reference-control gains depend on the reference bank, search settings and control texts. GROVE distinguishes exact retrieval, reference-distant but specification-insensitive generation, and scorer-consistent evidence of functional conditioning without treating computational diagnostics as biological validation.",
+    "authors": [
+      "Leandro Yu Jin Liang",
+      "Bin Feng",
+      "Zi-Ang Ma",
+      "Jingyu Liu",
+      "Ming Zhang"
+    ],
+    "comments": "27 pages, including 8 pages of main text and references and 19 pages of supplementary material",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T07:18:11Z",
+    "updated": "2026-12-03T07:18:11Z",
+    "abs_url": "https://arxiv.org/abs/2612.05134",
+    "pdf_url": "https://arxiv.org/pdf/2612.05134",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05129",
+    "version": 1,
+    "title": "Mem-$\\infty$: Test-time Evolving Memory Embedding Models",
+    "abstract": "Long-term memory supports foundation-model agents across sessions and tasks. Existing memory harnesses entrust memory formation, revision, retention, and recall to elaborate, hand-designed external scaffolds. We explore a scalable, end-to-end alternative with Mem-$\\infty$, a family of memory embedding models (Mem-$\\infty$-1B and Mem-$\\infty$-4B) that perform these functions through an evolving episodic state. Mem-$\\infty$ realizes impressionistic generative memory: a learned parameter updater continually accumulates incoming experience into an associative state that reshapes the memory generator's parameters through low-rank coupling. For each question, the evolving generator produces a hazy memory embedding just in time for evidence retrieval. We train Mem-$\\infty$ with (i) contrastive evidence supervision and replay to learn accurate, persistent recall and (ii) embedding-space reinforcement learning to improve downstream utility. With naive RAG, Mem-$\\infty$-4B achieves 95.0% accuracy on LoCoMo; with simple multi-turn agentic RAG, it reaches 77.0% on BEAM-1M, exceeding Hindsight, Zep and Mem0. Mem-$\\infty$ can also empower existing memory harnesses: combining Mem-$\\infty$-1B with EverOS raises its HaluMem-Medium correctness to 87.8%. These results establish test-time evolving memory embedding models as a compact foundation for accurate and efficient agentic memory. Learning memory dynamics within the model offers a scalable path to fast recall with less reliance on elaborate external workflows.",
+    "authors": [
+      "Guibin Zhang",
+      "Chuanrui Hu",
+      "Yafeng Deng",
+      "Shuicheng Yan"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "cs.CL"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T07:13:04Z",
+    "updated": "2026-12-03T07:13:04Z",
+    "abs_url": "https://arxiv.org/abs/2612.05129",
+    "pdf_url": "https://arxiv.org/pdf/2612.05129",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05121",
+    "version": 1,
+    "title": "MMSearchArt: Training Unified Multimodal Deep Research Agents with Scalable Synthetic Task Mixtures",
+    "abstract": "Multimodal deep research agents extend internal knowledge with diverse external information sources. Their effectiveness depends on three core capabilities: visual grounding, cross-modal evidence seeking, and evidence organization and presentation. These capabilities underpin a broad spectrum of tasks, from targeted visual question answering to open-ended research. However, existing systems predominantly focus on task-specific optimization and predefined workflows, limiting their adaptability across tasks and environments. We present MMSearchArt, a unified multimodal deep research agent that develops these generalizable research capabilities to address heterogeneous information needs and satisfy task-specific requirements. To this end, we develop a vision-in-the-loop data synthesis framework that generates both visually objective answering and open-ended research tasks spanning diverse cross-modal reasoning patterns. We synthesize long-horizon tasks through dependency-aware compositional visual reasoning and employ environment-first synthesis to generate research tasks and rubrics from topic-specific workspaces. We further develop an effective post-training recipe integrating trajectory synthesis and quality assessment, mixed-task supervised fine-tuning, and mixed-task reinforcement learning across multiple harnesses. The reinforcement learning stages incorporate both rubrics based pointwise and pairwise reward signals to provide complementary feedback for policy optimization. Extensive evaluation on multimodal question-answering and open-ended research benchmarks demonstrates that MMSearchArt achieves state-of-the-art performance among frontier post-trained models and outperforms closed-source baselines.",
+    "authors": [
+      "Xiaohan Yu",
+      "Liyan Liu",
+      "Xiangnan Chen",
+      "Tao Xu",
+      "Ziao Ma",
+      "Zhuo Tao",
+      "Jinchao Ma",
+      "Huanyao Zhang",
+      "Li Huang",
+      "Haley Li",
+      "Ying Wang",
+      "Chao Feng",
+      "Lang Mei",
+      "Minhao Sun",
+      "Sichen Kang",
+      "Zhenan Fan",
+      "Siyu Mo",
+      "Yunkun Xu",
+      "Chong Chen",
+      "Zhijing Wu",
+      "Wentao Zhang"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI",
+      "cs.CL"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T07:06:30Z",
+    "updated": "2026-12-03T07:06:30Z",
+    "abs_url": "https://arxiv.org/abs/2612.05121",
+    "pdf_url": "https://arxiv.org/pdf/2612.05121",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05107",
+    "version": 1,
+    "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
+    "abstract": "When a robot agent reviews its execution history, it may find that its existing skills cannot meet a task requirement. It can import established skills from the web to fill the gap. As the library grows, however, several skills may serve the same purpose, leaving the agent to decide which one suits the scene. We introduce HandoffSelect to address this choice. An outer agent retrieves, adapts, and tests external skills when it identifies a capability gap. An inner agent reads descriptions of competing skills from memory and uses an action-conditioned world model to generate video previews of their proposed actions. It compares the states these actions would leave for the next skill. In egg placement, for example, the arm can grasp the egg securely and still strike the holder lid as it moves. The agent can inspect the previews for this risk before selecting a skill. With online world-model selection, HandoffSelect averaged 60.5 points across ten simulated RoboDojo egg-holder layouts. In a separate evaluation, specializing a RoboJEPA-based prediction head for lid contact increased the number of windows with warnings before lid motion from 15/20 to 18/20. Average precision rose from 0.141 to 0.188, while the background false-alarm rate rose from 24.5% to 28.8%.",
+    "authors": [
+      "Haoyuan Hu"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.RO",
+      "cs.AI"
+    ],
+    "primary_category": "cs.RO",
+    "published": "2026-12-03T06:55:53Z",
+    "updated": "2026-12-03T06:55:53Z",
+    "abs_url": "https://arxiv.org/abs/2612.05107",
+    "pdf_url": "https://arxiv.org/pdf/2612.05107",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.05106",
+    "version": 1,
+    "title": "TRACE: Continual Learning for Pretrained ECG Foundation Models",
+    "abstract": "Electrocardiogram (ECG) foundation models have shown strong transferability, yet real clinical deployment requires continual learning (CL) of evolving diagnostic labels, patient populations, and acquisition conditions. In this work, we study replay-free multi-label CL for pretrained ECG foundation models, where new diagnoses arrive sequentially and historical ECG records cannot be stored. Our analysis shows that this setting differs from classical vision-oriented pretrained CL: task-level prompts are too coarse for highly similar ECG diagnoses, frozen analytic classifiers provide stable but incomplete boundaries, and representation drift disrupts fine-grained waveform discrimination. Motivated by these findings, we propose Task-invariant Representation Augmentation for Continual ECG Diagnosis (TRACE). TRACE enriches frozen foundation representations with clinical morphology and lead-resolved multiscale waveform priors while maintaining a shared feature space throughout the task stream. It further introduces two analytic operating-point strategies: rank-preserving target-balanced regression for default decisions and label-wise operating-point refinement for final multi-label predictions. Experiments on a variety of ECG benchmarks and pretrained backbones show that TRACE consistently improves Macro-AUC and multi-label decision quality over representative CL baselines (e.g., improving Macro-AUC by 6.09-8.28 points on HuBERT-ECG).",
+    "authors": [
+      "Wenhao Zhao",
+      "Kanglei Zhou",
+      "Yuyang Miao",
+      "Liyuan Wang"
+    ],
+    "comments": "Accepted to AAAI 2027 (Main Technical Track). Extended version with technical appendices. Code: https://github.com/IMLfsv/TRACE/",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T06:55:26Z",
+    "updated": "2026-12-03T06:55:26Z",
+    "abs_url": "https://arxiv.org/abs/2612.05106",
+    "pdf_url": "https://arxiv.org/pdf/2612.05106",
+    "scoring": {
+      "score": 0,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": []
+    }
+  },
+  {
+    "id": "2612.06041",
+    "version": 1,
+    "title": "Algorithmic Amplification on X before National Elections in Europe",
+    "abstract": "Feed-ranking algorithms of social media platforms can impact public opinion, yet we have little insight into user feeds before elections. Here, we focus on understanding the default ``For You'' feed algorithm of X, formerly known as Twitter, before two key national elections of 2025 in the European Union: the German federal election and the Polish presidential election. We find that most recorded appearances of politicians' posts in the audited For You feeds came from right-wing parties. The most frequently appearing accounts included far-right politicians and activists, as well as the owner of X, Elon Musk, who in 2025 supported Germany's far-right AfD. We find that political parties at both ends of the German and Polish ideological spectra are overrepresented relative to their posting activity. To study the factors associated with post appearances, we model recorded feed appearances and apply explainable AI techniques. After accounting for observed post and account characteristics, our results suggest that the visibility of parties at the extremes of the German and Polish political spectra was significantly amplified by the feed algorithm. We discuss the relationship of these findings to major platform updates introduced after the 2022 ownership change of X. Our results highlight the importance of platform transparency and independent auditing mechanisms, such as the ones introduced by the European Union's Digital Services Act.",
+    "authors": [
+      "Tabia Tanzin Prama",
+      "Vishal Kalakonnavar",
+      "Paul Krauß",
+      "Przemyslaw A. Grabowicz"
+    ],
+    "comments": "11 pages, 4 figures, 5 tables",
+    "journal_ref": "",
+    "categories": [
+      "cs.CY",
+      "cs.AI",
+      "cs.SI"
+    ],
+    "primary_category": "cs.CY",
+    "published": "2026-12-03T16:42:35Z",
+    "updated": "2026-12-03T16:42:35Z",
+    "abs_url": "https://arxiv.org/abs/2612.06041",
+    "pdf_url": "https://arxiv.org/pdf/2612.06041",
+    "scoring": {
+      "score": -2,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "负向（无工业信号）",
+          "terms": [
+            "explainable"
+          ],
+          "weight": -2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05830",
+    "version": 1,
+    "title": "Prediction-to-Pathway Tracing: Explainable Pan-Cancer Classification and Biological Interpretation of Transcriptomic Profiles",
+    "abstract": "Gene-level attribution is widely used to interpret transcriptomic cancer classifiers, yet the biological relevance of attribution-derived gene sets is difficult to separate from the effects of expression abundance. We present Prediction-to-Pathway Tracing, a framework that evaluates gene-level explanations through functional enrichment, expression-based comparisons, model randomisation and feature perturbation. A convolution-and-attention classifier trained on all 60,660 annotated gene features of TCGA RNA-seq profiles reaches 93.1% test accuracy over 33 tumour types. Gradient x input recovers established tissue-of-origin markers such as KLK3, ALB, TG and SFTPB and gives 54 associations with MSigDB perturbation signatures at FDR < 0.05, compared with a mean of 14.9 for expression-matched random gene sets; plain saliency gives none. Mean-expression rankings and attributions of untrained networks, however, also yield significant, type-specific and tissue-concordant associations above the same null. Feature perturbation distinguishes the trained attribution rankings from these controls: replacing the ten highest-ranked genes per tumour type lowers the classification margin by 28.6 and 29.3 logits for gradient x input and integrated gradients, against 19.9 for an untrained network, 17.1 for mean expression and less than 1 for saliency and expression-matched random genes. Marker sets show limited agreement across model configurations and random initialisations (mean Jaccard indices 0.20 and 0.23). Functional enrichment alone is therefore insufficient to establish that an explanation reflects the classifier; biological interpretation should combine expression-aware controls with direct tests of model dependence, and the recovered signatures predominantly reflect tissue identity rather than malignancy-specific processes.",
+    "authors": [
+      "Keniel Peart",
+      "Joanna Grundy"
+    ],
+    "comments": "24 pages, 14 figures, 14 tables. Code, trained models and analysis outputs: https://github.com/keniel123/pathway-tracing",
+    "journal_ref": "",
+    "categories": [
+      "cs.LG",
+      "q-bio.GN",
+      "q-bio.QM"
+    ],
+    "primary_category": "cs.LG",
+    "published": "2026-12-03T14:43:14Z",
+    "updated": "2026-12-03T14:43:14Z",
+    "abs_url": "https://arxiv.org/abs/2612.05830",
+    "pdf_url": "https://arxiv.org/pdf/2612.05830",
+    "scoring": {
+      "score": -2,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "负向（无工业信号）",
+          "terms": [
+            "explainable"
+          ],
+          "weight": -2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05468",
+    "version": 1,
+    "title": "Generation of Cryptography Algorithms Using AI Agents",
+    "abstract": "Designing a new cryptographic algorithm for a stated security requirement, such as resistance to a cryptanalytically relevant quantum computer (CRQC), is today an expert-driven and slow process. This paper introduces \\emph{generative cryptography}: the automatic, or semi-automatic, generation of candidate cryptographic algorithms from a stated goal, the hardness assumptions the goal needs, and the hard mathematical problems that support those assumptions. In the semi-automatic mode, AI models act as a \\emph{crypto copilot} that assists a human team. We define the elements of a cryptography artifact and describe a discovery pipeline in which assumptions, problems and algorithms are determined or generated and then validated using agentic frameworks, retrieval-augmented generation, fine-tuned models, automated testing, automated theorem proving, adversarial AI agents and human experts. We describe the generation as nineteen steps, from the interpretation of a request to the packaging and documentation of the algorithm, carried out by three cooperating multi-agent systems for generation, for testing and validation, and for patching. Each generated algorithm is represented according to a model of cryptography artifacts, with goals, assumptions and hard problems as graphs. We describe two methods of generative mathematics for finding hard problems, the second based on a problem graph and a partially ordered lattice of problems. We treat quantum-safe cryptography and AI-safe cryptography as separate requirements that depend on the threat model, and we survey machine-learning-based cryptanalysis from 1991 to November 2026. We discuss hallucination and bias as risks at every step. The paper is conceptual: it presents the idea, its structure and its open issues, and does not report an implementation.",
+    "authors": [
+      "Ashish Kundu",
+      "Ramana Kompella"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.CR",
+      "cs.AI"
+    ],
+    "primary_category": "cs.CR",
+    "published": "2026-12-03T10:55:20Z",
+    "updated": "2026-12-03T10:55:20Z",
+    "abs_url": "https://arxiv.org/abs/2612.05468",
+    "pdf_url": "https://arxiv.org/pdf/2612.05468",
+    "scoring": {
+      "score": -2,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "负向",
+          "terms": [
+            "survey"
+          ],
+          "weight": -2
+        }
+      ]
+    }
+  },
+  {
+    "id": "2612.05127",
+    "version": 1,
+    "title": "How to Create a Benchmark: Benchmark Best Practices in the Agentic Era",
+    "abstract": "Frontier AI systems have moved from single-turn instruction following and self-contained reasoning to autonomous, tool-using agents, and are beginning to approach self-evolving workflows. This transition has changed what evaluation must measure. Empirical audits show frequent construct-, task-, and outcome-validity flaws across widely used agent benchmarks, including brittle or incomplete verifiers, exploitable execution harnesses, data contamination, and missing statistical tests. Combining recent evaluation standards, surveys, and security audits with direct benchmark-building experience, this paper outlines a lifecycle methodology for designing agentic benchmarks. We defend four positions: tasks should reflect genuine business and industrial value, be authored and/or specified by domain experts, sit inside the frontier difficulty band, and produce diagnostic outputs rather than only an aggregate mean. We examine two primary engineering bottlenecks in detail: stateful reinforcement-learning (RL) execution environments (tool validity, state isolation, the time-invariance trade-off, and security hardening) and agentic rubric design. For rubrics, we introduce an orthogonal Four-Axis Agentic Rubric Taxonomy (Evaluation Surface, Verification Mechanism, Scoring Semantics, and Criterion Origin), paired with fairness rules, human-judge pilot validation, and control-submission quality assurance. Finally, we illustrate promising directions in practice through ExpertCrowd-SWE (executable multi-file software engineering) and Top-MC (advisory management consulting), and summarize our recommendations in a Five-Stage Agentic Benchmark Blueprint.",
+    "authors": [
+      "Josip Vrdoljak",
+      "Manuj Garg",
+      "Akash Singh",
+      "Jalaj Garg",
+      "Alex Yarotsky",
+      "Sam Pigott",
+      "Bas Steunebrink"
+    ],
+    "comments": "",
+    "journal_ref": "",
+    "categories": [
+      "cs.AI"
+    ],
+    "primary_category": "cs.AI",
+    "published": "2026-12-03T07:11:43Z",
+    "updated": "2026-12-03T07:11:43Z",
+    "abs_url": "https://arxiv.org/abs/2612.05127",
+    "pdf_url": "https://arxiv.org/pdf/2612.05127",
+    "scoring": {
+      "score": -2,
+      "industrial_score": 0,
+      "topic_score": 0,
+      "hits": [
+        {
+          "group": "负向（无工业信号）",
+          "terms": [
+            "fairness"
+          ],
+          "weight": -2
+        }
+      ]
+    }
+  }
+]

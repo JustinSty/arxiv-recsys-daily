@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>每日推荐系统论文 · 2026-12-03</title>
+<title>每日推荐系统论文 · 2026-12-05</title>
 <style>
 :root {
   --bg: #f5f6f4;
@@ -76,136 +76,24 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 <body>
 <div class="wrap">
 <header>
-  <div class="date">2026-12-03</div>
-  <div class="tally">抓取 300 篇，通过硬过滤 62 篇，达到阈值 8 篇</div>
+  <div class="date">2026-12-05</div>
+  <div class="tally">抓取 300 篇，通过硬过滤 49 篇，达到阈值 1 篇</div>
 </header>
-<h2>今天读这些</h2><article class="paper">
+<h2>可能相关</h2><article class="paper">
   <div class="mark">
     <span class="num">1</span>
-    <span class="sub">14 分</span>
+    <span class="sub">6 分</span>
   </div>
   <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04884">Beyond Late Fusion: Reciprocal Critique and Revocable Decoding for Multimodal Generative Recommendation</a></h3>
-    <p class="who">Ji Dai、Zhuang Zhuang、Rongfeng Guo、Jie Chen 等 6 人</p>
+    <h3 class="title"><a href="https://arxiv.org/abs/2612.05351">PTMO: Enable Neural Network for Elastic Matryoshka Inference at Low-Cost</a></h3>
+    <p class="who">Tianyi Chen、Christina Huang、Jiachen Sun、Anil Ramakrishna 等 21 人</p>
     
     <details>
       <summary>英文摘要</summary>
-      <p class="abs">Several multimodal generative recommenders are trained with cross-conditioned objectives for textual and visual semantic identifier (SID) prediction, yet standard inference generates modality-specific candidates and fuses completed lists without critiquing individual decisions. On SynGR, nearly half of native Top-10 misses lie outside the union of four width-20 direct and reciprocal beams, beyond fixed-set reranking. We introduce RECAP (Reciprocal Evidence Critique with Actionable Prefix Repair), a 6.1M-parameter supervised correction plug-in for frozen backbones with compatible reciprocal interfaces. It localizes the first likely divergence, abstains without a credible legal alternative, and otherwise revokes and repairs the dependent suffix under refreshed evidence. Repaired proposals are rescored by the native model and compete for inclusion in the original fixed-width beam before unchanged fusion. Across MQL4GRec, MACRec, and SynGR on three Amazon categories, reciprocal critique improves localization over self critique in all nine settings. RECAP yields 4.4%-5.7% relative NDCG@10 gains while retaining over 98.9% of native Top-10 hits. On SynGR, measured-cost comparisons favor it over wider native search within its latency budget, process-guided search, and a more expensive train-matched reranker.</p>
+      <p class="abs">Elastic Matryoshka inference allows a single deep neural network to activate subnetworks of different widths in a nested manner to accommodate varying serving budgets. However, constructing such nested networks typically requires costly specialized training. We introduce Post-Training Matryoshka Optimization (PTMO), a framework that reparameterizes pretrained neural networks into Matryoshka-friendly representations without additional training. PTMO comprises three dedicated algorithmic components: (i) identifying and partitioning the network variables into groups that admit function-preserving permutations or orthogonal transformations (MPIGs); (ii) applying composed importance-based transformation to MPIGs; and (iii) allocating heterogeneous widths across MPIGs via budget orchestration to construct nested subnetworks for multiple serving budgets. PTMO supports two complementary use cases. When the resulting subnetworks have meet the desired quality targets, they can be used directly for nested-width inference. When further adaptation is needed, PTMO provides a favorable initialization to accelerate the convergence of Matryoshka-aware training (MAT). Evaluations of convolutional networks, vision-language models, large language models, and diffusion language models across diverse applications, including generative recommendation, image classification, and common-sense reasoning, demonstrate the generality and efficacy of PTMO.</p>
     </details>
-    <div class="hits"><span>工业信号：latency</span><span>公司：amazon</span><span>主题：generative recommendation、late fusion</span><span>会议：wsdm</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04884">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04884">PDF</a><span class="who">Accepted to WSDM 2027. 11 pages</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">2</span>
-    <span class="sub">14 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04447">Efficient Business-Controllable Autoregressive Re-ranking for Industrial Recommendation</a></h3>
-    <p class="who">Lele Chang、Chongwu Ruan、Kailun Zheng、Weiwei Zhang 等 7 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Generative re-ranking conditions each decision on previously selected items, enabling context-aware list modeling. Industrial deployment faces two barriers: business controls require explicit candidate-level scores, and scoring hundreds of candidates at every round makes projection and attention a latency bottleneck. We propose a business-controllable, mask-driven discriminative auto-regressive (AR) re-ranking framework. It preserves explicit scores and represents business coefficients and online controls as model inputs. Dynamic attention and feasibility masks encode AR dependencies and business-compatible candidate selection. Multi-round prediction, rule execution, and selection run in a unified static serving graph, enabling graph-level optimization. Cross-round caching reuses round-invariant projections. For deeper layers, the Off-Diagonal Transformer (ODT) mitigates Self-Loop Dominance by removing candidate-side key-value projections and attention self-loops. It focuses attention on candidate-context interactions while preserving point-wise information through residual pathways, reducing per-round KV-projection and attention complexities from $O(ND^2)$ and $O(N(N+L)D)$ to $O(D^2)$ and $O(NLD)$, where $N$, $L$, and $D$ are candidate count, list length, and hidden size. On Shopee&#x27;s Product Detail Page, the framework improves CTR/CVR GAUC by 0.53/0.79 percentage points, with TensorFlow graph execution latency below 7.5 ms on an NVIDIA L40S GPU. Online A/B tests across six regions show Order gains of 2.58%-4.66% and GMV gains of 2.38%-5.80%. It is fully deployed across all PDP regions and in Daily Discover in Indonesia, Shopee&#x27;s largest market, with rollout to other regions planned.</p>
-    </details>
-    <div class="hits"><span>工业信号：deployed、latency、online a/b、serving</span><span>公司：shopee</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04447">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04447">PDF</a><span class="who">14 pages, 9 figures. This is the same manuscript as on-hold submission submit/8303016, with primary classification corrected to cs.IR, an updated title, and minor LaTeX formatting fixes</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">3</span>
-    <span class="sub">13 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.03849">Improving Sequential Recommendation through Reinforced Serendipitous Guidance from LLMs</a></h3>
-    <p class="who">Hongxi Cui、Yijia Sun、Xuri Ge、Jiyuan Yang 等 11 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Serendipity recommendation aims to introduce unexpected yet interesting items to broaden user interests, mitigating filter bubbles and improving long-term system profits. While recent studies have explored Large Language Models (LLMs) for serendipitous recommendation, existing methods still fail to: (1) achieve low-latency exploration over a large scale of items due to the high cost of LLMs; and (2) effectively integrate serendipitous exploration with the exploitation of collaborative signals. To address the above limitations, we propose RESELL, a novel framework to improve sequential recommendation via reinforced serendipitous guidance from LLMs. Specifically, RESELL first utilizes a teacher LLM to perform serendipitous intent reasoning from historical interactions. Then, a student LLM is trained upon the reasoning trajectories and reinforcement learning (RL) based on the recall of serendipitous items. The student LLM then serves as the model to infer serendipitous user intents. Finally, a lightweight sequential recommender (e.g., SASRec) is fine-tuned through RL to align with the serendipitous intent guidance from the student LLM, successfully integrating serendipitous exploration with sequential collaborative signals. For serving, only the fine-tuned lightweight sequential recommender is utilized to generate recommendation,without any heavy LLM computation. Experiments on four real-world datasets show that RESELL effectively improves the sequential recommender, significantly boosting recommendation serendipity while maintaining superior overall accuracy. Codes are publicly accessible via https://github.com/hongxicui111-eng/RESELL.</p>
-    </details>
-    <div class="hits"><span>工业信号：latency、serving</span><span>主题：sequential recommendation</span><span>会议：wsdm</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.03849">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.03849">PDF</a><span class="who">Accepted by WSDM 2027</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">4</span>
-    <span class="sub">8 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04785">CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users</a></h3>
-    <p class="who">Hyeongjun Yun、Taesan Kim、Dongjoon Hong、Junui Hong 等 10 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Cross-Domain Recommendation is essential for enabling cross-sell in multi-service platforms; however, limited user overlap and strict cross-service data-sharing constraints often result in little to no ground-truth supervision for cross-domain learning. To bridge this gap, we propose an LLM-based framework for cross-domain recommendation in the non-overlapping user scenario. First, we propose an agentic pipeline that constructs cross-domain pseudo supervision, which is unavailable in the non-overlapping user scenario, by leveraging a user&#x27;s source-domain history to generate a target-domain item recommendation. Using this dataset, we further propose Coupled User-GRouped REinforcement Learning (CURE), which induces coupling between in- and cross-domain gradient updates via user-level joint normalization, thereby calibrating synthetic cross-domain updates against reliable in-domain signals. We provide a theoretical analysis showing that user-level coupling stabilizes policy updates under imperfect pseudo supervision and improves cross-domain generalization. Experiments on Amazon Reviews and MovieLens show consistent gains over baselines in cross-domain recommendation, while also improving in-domain performance. An online A/B test demonstrates a statistically significant 56% lift in click-through rate over existing ML methods. We released our data and code to support reproducibility: https://github.com/cpark88/CURE.</p>
-    </details>
-    <div class="hits"><span>工业信号：a/b test、online a/b</span><span>会议：neurips</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04785">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04785">PDF</a><span class="who">Accepted at NeurIPS 2026</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">5</span>
-    <span class="sub">8 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.03806">REAL: A Rubric- and Evidence-driven Agentic Labeling Framework for Search Relevance</a></h3>
-    <p class="who">Yuansu Hao、Yi Lu、Li Wang、Xialong Liu 等 5 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">High-quality annotations are essential for training relevance models in industrial search advertising, but large-scale manual annotation is costly and subject to inter-annotator disagreement. Although large language models (LLMs) show promise for relevance annotation, existing methods focus on individual stages, lacking holistic modeling and coordinated optimization of the human annotation workflow. We propose REAL, a Rubric- and Evidence-driven Agentic Labeling framework that integrates evidence gathering, judgment, review, and rubric updating into a collaborative system. For evidence gathering and judgment, Judge Agent uses augmented knowledge obtained from Analyzers to make relevance judgments. For low-confidence samples, Review Agent examines alternative labels through selective counterfactual verification to reassess the initial judgment. For rubric updating, Feedback Agent diagnoses annotation errors to identify error patterns and gaps in the rubric. Rubric Agent proposes revisions, and REAL incorporates those that pass evaluation into the rubric for subsequent batches. Experiments on four datasets show consistent improvements over baselines, with accuracy gains of up to 10.7 percentage points over the strongest baseline. An online A/B test on Kuaishou&#x27;s search advertising platform achieves a 1.11% revenue increase and a 3 percentage-point reduction in the human-assessed top-8 bad-case rate.</p>
-    </details>
-    <div class="hits"><span>工业信号：a/b test、online a/b</span><span>公司：kuaishou</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.03806">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.03806">PDF</a></p>
-  </div>
-</article><h2>可能相关</h2><article class="paper">
-  <div class="mark">
-    <span class="num">6</span>
-    <span class="sub">7 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04835">TS-Edit: A Model Editing Framework for Adversarial Defense in Time-Series Foundation Models</a></h3>
-    <p class="who">Vaibhav Achar、Jathin Shettigar Nagabhushan、Abhishek Bhardwaj、Saptarshi Sengupta</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Time-series foundation models (TSFMs) report strong zero-shot forecasting performance, but where they store factual associations internally that drive a particular forecast, and whether the association can be corrected after a malicious attack are open questions. While these models are increasingly deployed in industrial settings such as power grids, traffic and finance, they remain vulnerable to careful backdoor injections inducing catastrophic operational hazards. To address this, we introduce TS-Edit, a novel model editing framework for adversarial defense in TSFMs. We extend model interpretability approaches built for language models such as causal tracing, ROME, sequential ROME and MEMIT on TimesFM 2.5, a decoder-only transformer model and evaluate the framework on popular time-series benchmarks. We use masked white-box attacks (FGSM, BIM and PGD) to corrupt a single segment of the context window; causal tracing then localizes the damage across various MLP layers and a closed-form rank-one update to the identified feed-forward weight then repairs the corrupted forecast. For instance, a single ROME edit after PGD on UCI Electricity reduces the corrupted-forecast NRMSE by 38.5x, with clean-input specificity drift on the order of 10^-4. Reusing the same PGD-localized layer for BIM and FGSM (cross-attack transfer) repairs those attacks by 12.2x and 1.2x respectively, and consistent results across datasets. Subsequent iterative editing exposes a restoration-versus-specificity trade-off. Sequential ROME gives the most consistent restoration across attacks, whereas MEMIT attains both the lowest error and the lowest specificity under the strongest attack, PGD. In every case the clean-input drift remains negligible. Together, these results demonstrate that both the key-value memory interpretation of feed-forward layers and their localized editability can extend beyond language models.</p>
-    </details>
-    <div class="hits"><span>工业信号：deployed</span><span>会议：neurips</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04835">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04835">PDF</a><span class="who">40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: TS-LIMITS</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">7</span>
-    <span class="sub">7 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04678">Directed Upstream Learning: Steering Auxiliary Models for Frozen Recommenders</a></h3>
-    <p class="who">Weiqing He、Yassine Abbahaddou、Siyuan Gao、Kun Han 等 9 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Mature recommendation systems rely on serving-critical rankers that are costly or risky to retrain. We study the reverse of the usual adaptation problem: the downstream ranker stays frozen, while an independently developed upstream is adapted to complement it through a lightweight additive interface. Fine-tuning the upstream on the recommendation objective is the natural solution, but we find that it over-specializes the upstream into a ranker-specific correction, erasing decodable semantics, distorting representation geometry, and yielding unstable gains. Directed Upstream Learning (DUL) instead uses recommendation supervision as the direction of adaptation, while a semantic anchor keeps the upstream&#x27;s own task solvable and a geometric anchor limits drift from the pretrained geometry. Across four frozen downstream architectures and thirteen datasets spanning 2K to 2M users, DUL improves the downstream-only baseline in all 52 settings and outperforms direct fine-tuning in 45, while better preserving decodability and pretrained structure. It generalizes across image encoders and a behavior-graph upstream, and transfers to unseen content targets, other frozen downstreams, and additive composition.</p>
-    </details>
-    <div class="hits"><span>工业信号：serving</span><span>会议：wsdm</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04678">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04678">PDF</a><span class="who">Accepted to WSDM 2027. 21 pages including appendix</span></p>
-  </div>
-</article><article class="paper">
-  <div class="mark">
-    <span class="num">8</span>
-    <span class="sub">5 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.04106">Multi-Task Post-Training of Small Language Models for Industrial Job-Person Matching: From SFT Cold-Start to Reinforcement Learning</a></h3>
-    <p class="who">Fuyuan Zhang、Xiaodong Zhong、Huabi Liang、Ping Lu 等 9 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Job-person matching is a core component of recruitment platforms. Large language models (LLMs) judge semantics better, yet deploying them here is difficult: online pipelines bound latency and concurrency, API and self-hosted inference costs scale with volume, and long chain-of-thought (CoT) tightens both. We study two scenarios and a low-cost path: resume screening must return a verdict in one minute, replacing a per-call external API with a self-hosted model; ad-invitation ranking must consume all JD-resume pairs in about ten minutes, so any slowdown misses the window. They leave one feasible region: a single small model with no-CoT inference. We build on Qwen3-4B and organize JD dimension extraction, dimension-level matching, and overall matching into a capability ladder, with independent samples and one distillation pipeline for two-stage training: an SFT cold start followed by GSPO-based reinforcement learning (RL). On stratified evaluation sets (4,388/3,587/4,093), SFT (E9) raises the exact-match rate of both structured tasks from 23.0/14.2 to 72.4/59.8, and RL4 further to 88.4/64.1; overall matching stays near 0.64. Dimension extraction exceeds Qwen3.7-Max and DeepSeek-V4-Pro, dimension-level matching trails them by 3.6-7.8 pp yet beats Qwen3.7-Plus and DeepSeek-V4-Flash, and overall matching trades wins and losses with all four. RL gains shrink with reward verifiability: largest on extraction; on noisy semantic judgment, SFT must come first, with RL as conditional refinement. Online experiments yield two re-ranking rules: the LLM re-ranking increment concentrates in a pCVR band, where in-band weighting helps, with limited cross-band gain; after rollout by job family, HR positive feedback rises in soft-semantic families and falls in hard-skill families, canceling out globally. LLM intervention in re-ranking should thus be opened by band and job family, not at full volume.</p>
-    </details>
-    <div class="hits"><span>工业信号：latency</span><span>主题：multi-task</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.04106">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.04106">PDF</a><span class="who">37 pages, 8 figures, 21 tables</span></p>
+    <div class="hits"><span>工业信号：serving</span><span>主题：generative recommendation</span></div>
+    <p class="links"><a href="https://arxiv.org/abs/2612.05351">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.05351">PDF</a></p>
   </div>
 </article>
 <footer>
