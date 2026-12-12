@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>每日推荐系统论文 · 2026-12-11</title>
+<title>每日推荐系统论文 · 2026-12-12</title>
 <style>
 :root {
   --bg: #f5f6f4;
@@ -76,26 +76,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 <body>
 <div class="wrap">
 <header>
-  <div class="date">2026-12-11</div>
-  <div class="tally">抓取 300 篇，通过硬过滤 62 篇，达到阈值 1 篇</div>
+  <div class="date">2026-12-12</div>
+  <div class="tally">抓取 300 篇，通过硬过滤 0 篇，达到阈值 0 篇</div>
 </header>
-<h2>可能相关</h2><article class="paper">
-  <div class="mark">
-    <span class="num">1</span>
-    <span class="sub">6 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.16618">MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking</a></h3>
-    <p class="who">Boou Jiang、Yichen Hao、Xiangyu Zou、Wen Xia</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency dilemma. (1) Efficient static rerankers often yield lower QA accuracy because their evidence focus cannot adapt as intermediate facts are resolved. (2) By contrast, interleaved retrieval-reasoning approaches provide this adaptivity through repeated reasoning generation, but incur substantially higher latency. We propose Magnet, a multi-hop QA reranker designed to improve this trade-off. The key observation is that evidence selected at one hop can form a grounded evidence state that conditions attention-based selection at the next, enabling lightweight hop-to-hop adaptation. This progressively redirects later hops toward complementary evidence and organizes them into a reasoning-compatible order without generating intermediate rationales, while keeping the candidate passage prefix static for KV reuse. Experiments on four LLMs and two widely used multi-hop QA benchmarks suggest that Magnet Pareto-dominates in most cases. Over all settings, it cuts end-to-end latency by 55.7% over IRCoT (+14.6% F1 over ICR), and our materialization-free vLLM realization (Flash-LSE) speeds up online serving (excluding decomposition) 5.0x to 2.16 s/query.</p>
-    </details>
-    <div class="hits"><span>工业信号：latency、serving</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.16618">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.16618">PDF</a></p>
-  </div>
-</article>
+<p class="empty">今天没有达到阈值的论文。周末和节假日 arXiv 不发布新论文，工作日出现这种情况可以考虑调低阈值。</p>
 <footer>
   <p><a href="feed.xml">RSS</a> · <a href="archive.html">历史</a></p>
   <p>数据来自 arXiv，按本地规则打分排序。分数只是排序依据，不代表论文质量。</p>

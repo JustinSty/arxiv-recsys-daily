@@ -3,15 +3,9 @@
 <channel>
   <title>每日推荐系统论文</title>
   <link>https://arxiv.org/list/cs.IR/new</link>
-  <description>每日筛选的工业推荐系统论文（2026-12-11）</description>
+  <description>每日筛选的工业推荐系统论文（2026-12-12）</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 11 Dec 2026 16:50:38 +0000</lastBuildDate>
-  <item>
-    <title>MAGNET: Accurate and Efficient Multi-Hop Question Answering via Evidence-Conditioned State Tracking</title>
-    <link>https://arxiv.org/abs/2612.16618</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.16618</guid>
-    <pubDate>Fri, 11 Dec 2026 16:50:38 +0000</pubDate>
-    <description>规则分 6 — Multi-hop question answering requires large language models (LLMs) to combine evidence distributed across long contexts. Existing approaches face an accuracy-efficiency dilemma. (1) Efficient static rerankers often yield lower QA accuracy because their evidence focus cannot adapt as intermediate facts are resolved. (2) By contrast, interleaved retrieval-reasoning approaches provide this adaptivity through repeated reasoning generation, but incur substantially higher latency. We propose Magnet, a multi-hop QA reranker designed to improve this trade-off. The key observation is that evidence selected at one hop can form a grounded evidence state that conditions attention-based selection at the next, enabling lightweight hop-to-hop adaptation. This progressively redirects later hops toward complementary evidence and organizes them into a reasoning-compatible order without generating intermediate rationales, while keeping the candidate passage prefix static for KV reuse. Experiments on four LLMs and two widely used multi-hop QA benchmarks suggest that Magnet Pareto-dominates in most cases. Over all settings, it cuts end-to-end latency by 55.7% over IRCoT (+14.6% F1 over ICR), and our materialization-free vLLM realization (Flash-LSE) speeds up online serving (excluding decomposition) 5.0x to 2.16 s/query.</description>
-  </item>
+  <lastBuildDate>Sat, 12 Dec 2026 15:50:48 +0000</lastBuildDate>
+
 </channel>
 </rss>
