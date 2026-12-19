@@ -3,15 +3,9 @@
 <channel>
   <title>每日推荐系统论文</title>
   <link>https://arxiv.org/list/cs.IR/new</link>
-  <description>每日筛选的工业推荐系统论文（2026-12-17）</description>
+  <description>每日筛选的工业推荐系统论文（2026-12-18）</description>
   <language>zh-cn</language>
-  <lastBuildDate>Fri, 18 Dec 2026 06:55:55 +0000</lastBuildDate>
-  <item>
-    <title>From Relevance to Utility: Yuanbao Search for LLM Agents</title>
-    <link>https://arxiv.org/abs/2612.29115</link>
-    <guid isPermaLink="true">https://arxiv.org/abs/2612.29115</guid>
-    <pubDate>Fri, 18 Dec 2026 06:55:55 +0000</pubDate>
-    <description>规则分 12 — Yuanbao Search is a Tencent-built search engine designed for LLM agents rather than human browsing. Conventional search systems primarily optimize human-centric relevance and interaction signals, which are not directly aligned with the utility of retrieved documents for downstream LLM generation. To bridge this gap, we unify retrieval, ranking, and document selection under a single Query-Specific Rubric. The rubric is produced by a coarse-to-fine pipeline at scale and defines utility for individual documents and for document sets. A Labeler predicts document utility for retrieval and ranking. A fixed evaluator uses the same rubric to score sets during training of an offline selection teacher, whose selections supervise the online Gist Selector through distillation. Alignment alone is not sufficient, because long-document ranking and set selection must also fit the serving budget. FineGist compresses each document into a segment-level Gist memory that is computed offline, frozen after multi-task pre-training, and reused across queries, and hierarchical KV reuse substantially reduces document-side storage. The Gist Selector compresses each candidate into a few Gist states and reads a compact candidate pool before choosing a set. Both stages stay within the production latency budget, and the compressed ranker remains close to the uncompressed upper bound. Deployed in Yuanbao Search, the pipeline improves end-to-end answer quality by 11.30% over the online production baseline.</description>
-  </item>
+  <lastBuildDate>Sat, 19 Dec 2026 06:42:07 +0000</lastBuildDate>
+
 </channel>
 </rss>

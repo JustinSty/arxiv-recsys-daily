@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>每日推荐系统论文 · 2026-12-17</title>
+<title>每日推荐系统论文 · 2026-12-18</title>
 <style>
 :root {
   --bg: #f5f6f4;
@@ -76,26 +76,10 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 <body>
 <div class="wrap">
 <header>
-  <div class="date">2026-12-17</div>
-  <div class="tally">抓取 300 篇，通过硬过滤 65 篇，达到阈值 1 篇</div>
+  <div class="date">2026-12-18</div>
+  <div class="tally">抓取 300 篇，通过硬过滤 0 篇，达到阈值 0 篇</div>
 </header>
-<h2>今天读这些</h2><article class="paper">
-  <div class="mark">
-    <span class="num">1</span>
-    <span class="sub">12 分</span>
-  </div>
-  <div class="body">
-    <h3 class="title"><a href="https://arxiv.org/abs/2612.29115">From Relevance to Utility: Yuanbao Search for LLM Agents</a></h3>
-    <p class="who">Yu Lu、Lixin Zou、Jane Xi、Kailin Jiang 等 20 人</p>
-    
-    <details>
-      <summary>英文摘要</summary>
-      <p class="abs">Yuanbao Search is a Tencent-built search engine designed for LLM agents rather than human browsing. Conventional search systems primarily optimize human-centric relevance and interaction signals, which are not directly aligned with the utility of retrieved documents for downstream LLM generation. To bridge this gap, we unify retrieval, ranking, and document selection under a single Query-Specific Rubric. The rubric is produced by a coarse-to-fine pipeline at scale and defines utility for individual documents and for document sets. A Labeler predicts document utility for retrieval and ranking. A fixed evaluator uses the same rubric to score sets during training of an offline selection teacher, whose selections supervise the online Gist Selector through distillation. Alignment alone is not sufficient, because long-document ranking and set selection must also fit the serving budget. FineGist compresses each document into a segment-level Gist memory that is computed offline, frozen after multi-task pre-training, and reused across queries, and hierarchical KV reuse substantially reduces document-side storage. The Gist Selector compresses each candidate into a few Gist states and reads a compact candidate pool before choosing a set. Both stages stay within the production latency budget, and the compressed ranker remains close to the uncompressed upper bound. Deployed in Yuanbao Search, the pipeline improves end-to-end answer quality by 11.30% over the online production baseline.</p>
-    </details>
-    <div class="hits"><span>工业信号：deployed、latency、serving</span><span>公司：tencent</span><span>主题：multi-task</span></div>
-    <p class="links"><a href="https://arxiv.org/abs/2612.29115">arXiv 页面</a><a href="https://arxiv.org/pdf/2612.29115">PDF</a><span class="who">30 pages, 8 figures, 5 tables, technical report</span></p>
-  </div>
-</article>
+<p class="empty">今天没有达到阈值的论文。周末和节假日 arXiv 不发布新论文，工作日出现这种情况可以考虑调低阈值。</p>
 <footer>
   <p><a href="feed.xml">RSS</a> · <a href="archive.html">历史</a></p>
   <p>数据来自 arXiv，按本地规则打分排序。分数只是排序依据，不代表论文质量。</p>
